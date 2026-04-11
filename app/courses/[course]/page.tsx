@@ -167,10 +167,10 @@ export default function UndergraduateDetails() {
 
               {/* Buttons */}
               <div className="flex flex-wrap gap-4">
-                <button className="group bg-blue-600 text-white px-8 py-4 rounded-2xl font-semibold hover:bg-blue-700 transition-all flex items-center gap-2 shadow-lg shadow-blue-200">
+                {/* <button className="group bg-blue-600 text-white px-8 py-4 rounded-2xl font-semibold hover:bg-blue-700 transition-all flex items-center gap-2 shadow-lg shadow-blue-200">
                   Explore Programs
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </button>
+                </button> */}
 
                 <button className="bg-white text-gray-700 px-8 py-4 rounded-2xl font-semibold border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all">
                   Free Consultation
@@ -309,10 +309,10 @@ export default function UndergraduateDetails() {
                   ))}
                 </div>
 
-                <button className="text-blue-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                {/* <button className="text-blue-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
                   Explore Programs
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </button> */}
               </div>
             ))}
           </div>
