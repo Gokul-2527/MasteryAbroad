@@ -1,91 +1,54 @@
 "use client";
 import Image from "next/image";
-// Tip: Install lucide-react for professional icons: npm install lucide-react
 import {
-  CheckCircle,
   GraduationCap,
   Globe,
   ShieldCheck,
-  MapPin,
-  Headphones,
   LaptopIcon,
   AwardIcon,
   Users,
   Coins,
   ArrowRight,
   BookOpen,
-  Wrench,
-  Layers,
   Briefcase,
   Sparkles,
   TrendingUp,
   Heart,
   Award,
   Clock,
-  Star,
+  Lightbulb,
 } from "lucide-react";
 import worldRotate from "../assets/lottie/World-rotation.json";
 import worldMap from "../assets/lottie/World-map.json";
 import Lottie from "lottie-react";
 import { BsPassport } from "react-icons/bs";
 import Link from "next/link";
+import { coursesData } from "@/data/courses";
+import { useRouter } from "next/navigation";
+import { countriesData } from "@/data/countries";
+
+const iconMap: Record<string, React.ReactNode> = {
+  briefcase: <Briefcase />,
+  lightbulb: <Lightbulb />,
+  book: <BookOpen />,
+  globe: <Globe />,
+  growth: <TrendingUp />,
+  idea: <Lightbulb />,
+  health: <Briefcase />, // you can change later
+};
 export default function Home() {
-  const courses = [
-    {
-      title: "Undergraduate Programs (Bachelor's Degrees)",
-      description:
-        "Undergraduate programs are typically the first level of university studies, lasting 3 to 4 years depending on the country and course...",
-      icon: <GraduationCap className="w-6 h-6" />,
-      color: "from-blue-500 to-cyan-500",
-      bgColor: "bg-blue-50",
+  const router = useRouter();
+  const visibleCourses = Object.entries(coursesData)
+    .slice(0, 3)
+    .map(([key, course]) => ({
+      title: course.name,
+      description: course.hero.description,
+      icon: iconMap[course.popularFields?.[0]?.icon] || <BookOpen />,
+      bgColor: "bg-blue-100",
       textColor: "text-blue-600",
-    },
-    {
-      title: "Higher National Diplomas (HNDs)",
-      description:
-        "HNDs are work-related (vocational) higher education qualifications offered mainly in the UK and select institutions globally...",
-      icon: <BookOpen className="w-6 h-6" />,
-      color: "from-purple-500 to-pink-500",
-      bgColor: "bg-purple-50",
-      textColor: "text-purple-600",
-    },
-    {
-      title: "Postgraduate Programs (Master's Degrees)",
-      description:
-        "Postgraduate or Master's degrees are advanced academic programs for students who have completed a bachelor's degree...",
-      icon: <Layers className="w-6 h-6" />,
-      color: "from-emerald-500 to-teal-500",
-      bgColor: "bg-emerald-50",
-      textColor: "text-emerald-600",
-    },
-    {
-      title: "Diplomas and Advanced Diplomas",
-      description:
-        "Diploma courses are career-focused qualifications designed to provide industry-specific knowledge and practical skills...",
-      icon: <Briefcase className="w-6 h-6" />,
-      color: "from-orange-500 to-red-500",
-      bgColor: "bg-orange-50",
-      textColor: "text-orange-600",
-    },
-    {
-      title: "Research Degrees (MPhil/PhD/Doctorate)",
-      description:
-        "Research degrees focus on original academic research and are suited for students interested in academic...",
-      icon: <Briefcase className="w-6 h-6" />,
-      color: "from-rose-500 to-pink-500",
-      bgColor: "bg-rose-50",
-      textColor: "text-rose-600",
-    },
-    {
-      title: "Vocational Education and Training (VET)",
-      description:
-        "VET programs focus on practical skills and industry-based learning, often linked to specific trades or careers...",
-      icon: <Wrench className="w-6 h-6" />,
-      color: "from-cyan-500 to-blue-500",
-      bgColor: "bg-cyan-50",
-      textColor: "text-cyan-600",
-    },
-  ];
+      path: course.path,
+    }));
+
   const reviews = [
     {
       name: "Alex Johnson",
@@ -178,107 +141,21 @@ export default function Home() {
       statLabel: "Practical Components",
     },
   ];
-  const benefits = [
-    { title: "Free Consultation", icon: <Headphones className="w-6 h-6" /> },
-    { title: "University Selection", icon: <MapPin className="w-6 h-6" /> },
-    { title: "Visa Assistance", icon: <ShieldCheck className="w-6 h-6" /> },
-    {
-      title: "Scholarship Guidance",
-      icon: <CheckCircle className="w-6 h-6" />,
-    },
-    { title: "Application Support", icon: <Globe className="w-6 h-6" /> },
-    {
-      title: "Post Landing Support",
-      icon: <CheckCircle className="w-6 h-6" />,
-    },
-  ];
 
-  const countries = [
-    {
-      name: "Canada",
-      image: "/countries/canada.jpg",
-      flag: "/flags/Canada-Flag.png",
-      desc: "PR opportunities & top-tier tech hubs.",
-      path: "/countries/canada",
-      features: [
-        "World-class universities with globally recognized qualifications.",
-        "3-year post-study work visa for eligible graduates.",
-        "Safe, peaceful, and student-friendly environment.",
-        "Focus on practical learning and research-based teaching.",
-        "Work part-time up to 20 hours/week during studies.",
-      ],
-    },
-    {
-      name: "United Kingdom",
-      image: "/countries/UK.avif",
-      flag: "/flags/UK-Flag.png",
-      desc: "Short duration courses & rich heritage.",
-      path: "/countries/uk",
-      features: [
-        "Home to world-renowned Ivy League-equivalent universities.",
-        "2-year Graduate Route post-study work permit.",
-        "Intensive 1-year Master's programs saving time and tuition.",
-        "Global hub for finance, arts, and cutting-edge technology.",
-        "Extensive scholarship opportunities for international students.",
-      ],
-    },
-    {
-      name: "Malaysia",
-      image: "/countries/Malaysia.jpg",
-      flag: "/flags/Malaysia-Flag.jpg",
-      desc: "Affordable excellence & cultural diversity.",
-      path: "/countries/malaysia",
-      features: [
-        "High-quality education at a fraction of Western costs.",
-        "Twining programs with top UK and Australian universities.",
-        "Low cost of living with a high standard of modern infrastructure.",
-        "English-speaking environment in a multicultural society.",
-        "Simplified visa procedures and high visa approval rates.",
-      ],
-    },
-    {
-      name: "Germany",
-      image: "/countries/Germany.jpeg",
-      flag: "/flags/Germany-Flag.avif",
-      desc: "Free education & engineering excellence.",
-      path: "/countries/germany",
-      features: [
-        "No or very low tuition fees at public universities.",
-        "Global leader in Engineering, Technology, and Innovation.",
-        "18-month post-study work visa to find a career.",
-        "Strong economy with high demand for skilled professionals.",
-        "Rich cultural experience in the heart of Europe.",
-      ],
-    },
-    {
-      name: "Ireland",
-      image: "/countries/Ireland.jpg",
-      flag: "/flags/Ireland-Flag.avif",
-      path: "/countries/ireland",
-      desc: "Europe's tech hub with great post-study work.",
-      features: [
-        "European headquarters for Google, Apple, and Meta.",
-        "2-year stay-back option for postgraduate students.",
-        "Only English-speaking country in the Eurozone.",
-        "One of the world's most friendly and safest countries.",
-        "Rapidly growing economy with vast networking potential.",
-      ],
-    },
-    {
-      name: "USA",
-      image: "/countries/USA.jpg",
-      flag: "/flags/USA-Flag.avif",
-      desc: "The global gold standard of education.",
-      path: "/countries/usa",
-      features: [
-        "Home to the highest number of top-ranked global universities.",
-        "STEM OPT extension allowing up to 3 years of work.",
-        "Unmatched research facilities and funding opportunities.",
-        "Diverse campus life with students from every corner of the globe.",
-        "Focus on holistic development and flexible curriculum.",
-      ],
-    },
-  ];
+  const countries = Object.entries(countriesData)
+    .slice(0, 6)
+    .map(([key, country]) => ({
+      key,
+      name: country.name,
+      flag: country.flag,
+      desc: country.desc,
+      features: country.features,
+      image: country.hero.image,
+      subtitle: country.hero.subtitle,
+      // stats: country.stats?.slice(0, 2),
+      path: `/countries/${key}`,
+    }));
+
   const achievements = [
     { title: "Years of Experience", value: "5+", icon: <LaptopIcon /> },
     { title: "Success Story", value: "1,000+", icon: <AwardIcon /> },
@@ -344,44 +221,46 @@ export default function Home() {
 
           {/* Courses Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {courses.map((course, index) => (
+            {visibleCourses.map((course, index) => (
               <div
                 key={index}
                 className="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-transparent"
               >
-                {/* Icon */}
                 <div
                   className={`${course.bgColor} w-12 h-12 rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300`}
                 >
                   <div className={course.textColor}>{course.icon}</div>
                 </div>
 
-                {/* Title */}
                 <h3 className="text-lg font-bold text-gray-900 mb-3 leading-tight group-hover:text-blue-600 transition-colors">
                   {course.title}
                 </h3>
 
-                {/* Description */}
                 <p className="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-3">
                   {course.description}
                 </p>
 
-                {/* Explore Link */}
-                <button className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:gap-3 transition-all group/btn">
-                  Explore more
-                  <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                <button
+                  onClick={() => {
+                    router.push(course.path);
+                  }}
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:gap-3 transition-all group/btn"
+                >
+                  {" "}
+                  Explore more{" "}
+                  <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />{" "}
                 </button>
               </div>
             ))}
           </div>
 
           {/* Bottom CTA */}
-          <div className="text-center mt-12">
+          <div className="text-center mt-10">
             <Link
-              href="/courses/undergraduate"
-              className="inline-flex items-center gap-2 px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 hover:shadow-xl"
+              href="/courseLists"
+              className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:gap-5 transition-all"
             >
-              View All Programs
+              View All Courses
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -488,13 +367,13 @@ export default function Home() {
               <div className="flex items-center gap-2">
                 <Award className="w-5 h-5 text-blue-500" />
                 <span className="text-sm text-gray-600">
-                  Trusted by 10,000+ Students
+                  Trusted by 1000+ Students
                 </span>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="w-5 h-5 text-blue-500" />
                 <span className="text-sm text-gray-600">
-                  10+ Years of Excellence
+                  5+ Years of Excellence
                 </span>
               </div>
               <div className="flex items-center gap-2">
@@ -614,10 +493,10 @@ export default function Home() {
               </p>
             </div>
             <Link
-              href="/countries/canada"
-              className="mt-6 md:mt-0 text-blue-600 font-bold border-b-2 border-blue-600 pb-1"
+              href="/countryLists"
+              className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:gap-5 transition-all"
             >
-              View All Destinations
+              View All Destinations <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 

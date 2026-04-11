@@ -58,6 +58,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/undergraduate",
   },
 
   postgraduate: {
@@ -107,6 +108,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/postgraduate",
   },
 
   research: {
@@ -169,6 +171,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/research",
   },
 
   hnd: {
@@ -227,6 +230,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/hnd",
   },
 
   diploma: {
@@ -288,6 +292,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/diploma",
   },
 
   vet: {
@@ -346,6 +351,7 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/vet",
   },
 
   pathway: {
@@ -398,5 +404,6 @@ export const coursesData = {
         },
       ],
     },
+    path: "/courses/pathway",
   },
 };

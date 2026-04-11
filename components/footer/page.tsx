@@ -45,32 +45,33 @@ export default function Footer() {
 
   const quickLinks = [
     { name: "About us", href: "/about" },
-    { name: "Our Courses", href: "/courses/undergraduate" },
+    { name: "Our Courses", href: "/courseLists" },
+    { name: "Countries", href: "/countryLists" },
     { name: "Contact Us", href: "/contact" },
   ];
 
-const socialLinks = [
-  {
-    icon: <FaFacebook className="w-5 h-5" />,
-    href: "https://www.facebook.com",
-    color: "hover:bg-blue-600",
-  },
-  {
-    icon: <BsInstagram className="w-5 h-5" />,
-    href: "https://www.instagram.com",
-    color: "hover:bg-pink-600",
-  },
-  {
-    icon: <LiaLinkedin className="w-5 h-5" />,
-    href: "https://www.linkedin.com",
-    color: "hover:bg-blue-700",
-  },
-  {
-    icon: <X className="w-5 h-5" />,
-    href: "https://www.twitter.com",
-    color: "hover:bg-black",
-  },
-];
+  const socialLinks = [
+    {
+      icon: <FaFacebook className="w-5 h-5" />,
+      href: "https://www.facebook.com",
+      color: "hover:bg-blue-600",
+    },
+    {
+      icon: <BsInstagram className="w-5 h-5" />,
+      href: "https://www.instagram.com",
+      color: "hover:bg-pink-600",
+    },
+    {
+      icon: <LiaLinkedin className="w-5 h-5" />,
+      href: "https://www.linkedin.com",
+      color: "hover:bg-blue-700",
+    },
+    {
+      icon: <X className="w-5 h-5" />,
+      href: "https://www.twitter.com",
+      color: "hover:bg-black",
+    },
+  ];
 
   return (
     <footer className="primary-bg text-white pt-20 pb-10 relative overflow-hidden">

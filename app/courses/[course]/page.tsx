@@ -1,20 +1,11 @@
 "use client";
-import React from "react";
-import Image from "next/image";
 import {
   Clock,
   GraduationCap,
-  CheckCircle2,
   Globe2,
   BookOpen,
-  ArrowRight,
   Lightbulb,
   Briefcase,
-  Calendar,
-  MapPin,
-  Users,
-  Award,
-  ChevronRight,
   Wrench,
   GitBranch,
   TrendingUp,
@@ -22,8 +13,8 @@ import {
 } from "lucide-react";
 import { coursesData } from "@/data/courses";
 import { useParams } from "next/navigation";
-import { BiHealth } from "react-icons/bi";
-import { GiHealthCapsule, GiHealthNormal } from "react-icons/gi";
+import { GiHealthNormal } from "react-icons/gi";
+
 const iconMap = {
   briefcase: <Briefcase className="w-6 h-6" />,
   lightbulb: <Lightbulb className="w-6 h-6" />,
@@ -50,78 +41,6 @@ export default function UndergraduateDetails() {
   if (!data) return <div className="p-10">{data} Courses not found</div>;
   const fields = data?.popularFields || [];
   const whyChoose = data?.whyChoose || {};
-  const requirements = [
-    {
-      title: "Academic Transcripts",
-      desc: "High school diploma or equivalent with competitive grades (minimum 60% or equivalent).",
-      icon: <GraduationCap className="w-5 h-5" />,
-    },
-    {
-      title: "English Proficiency",
-      desc: "IELTS (6.0 - 6.5) or TOEFL iBT (80-90) equivalent scores.",
-      icon: <Globe2 className="w-5 h-5" />,
-    },
-    {
-      title: "Statement of Purpose",
-      desc: "A compelling personal essay detailing your academic goals and career aspirations.",
-      icon: <BookOpen className="w-5 h-5" />,
-    },
-    {
-      title: "Financial Proof",
-      desc: "Evidence of funds to cover tuition fees and living expenses for the first year.",
-      icon: <Award className="w-5 h-5" />,
-    },
-  ];
-
-  const universities = [
-    {
-      name: "University of Melbourne",
-      location: "Australia",
-      rank: "#1 in Australia",
-      image: "/api/placeholder/80/80",
-    },
-    {
-      name: "University of Toronto",
-      location: "Canada",
-      rank: "Top 20 Globally",
-      image: "/api/placeholder/80/80",
-    },
-    {
-      name: "University of Manchester",
-      location: "UK",
-      rank: "Russell Group",
-      image: "/api/placeholder/80/80",
-    },
-    {
-      name: "National University of Singapore",
-      location: "Singapore",
-      rank: "Asia's #1",
-      image: "/api/placeholder/80/80",
-    },
-  ];
-
-  const benefits = [
-    {
-      icon: <Globe2 className="w-6 h-6" />,
-      title: "Global Perspective",
-      desc: "Study alongside students from 100+ countries",
-    },
-    {
-      icon: <Users className="w-6 h-6" />,
-      title: "International Network",
-      desc: "Build lifelong connections worldwide",
-    },
-    {
-      icon: <Award className="w-6 h-6" />,
-      title: "Career Opportunities",
-      desc: "Access to global job markets and internships",
-    },
-    {
-      icon: <Calendar className="w-6 h-6" />,
-      title: "Early Cultural Adaptation",
-      desc: "Develop cross-cultural skills early",
-    },
-  ];
 
   return (
     <div className="bg-white min-h-screen">

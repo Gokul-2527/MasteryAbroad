@@ -1,7 +1,14 @@
 export const countriesData = {
   australia: {
     name: "Australia",
-
+    features: [
+      "Globally ranked universities with strong research output.",
+      "Post-study work visa up to 4 years depending on qualification.",
+      "High quality of life with safe and multicultural cities.",
+      "Strong focus on practical and industry-oriented learning.",
+      "Work up to 48 hours per fortnight during studies.",
+    ], image: "/countries/canada.jpg",
+    flag: "/flags/Australia-Flag.png", desc: "Top universities, vibrant cities & strong post-study work options.",
     hero: {
       image:
         "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?q=80&w=2000",
@@ -129,6 +136,15 @@ export const countriesData = {
 
   canada: {
     name: "Canada",
+    features: [
+      "World-class universities with globally recognized qualifications.",
+      "3-year post-study work visa for eligible graduates.",
+      "Safe, peaceful, and student-friendly environment.",
+      "Focus on practical learning and research-based teaching.",
+      "Work part-time up to 20 hours/week during studies.",
+    ],  image: "/countries/canada.jpg",
+    flag: "/flags/Canada-Flag.png",
+    desc: "PR opportunities & top-tier tech hubs.",      path: "/countries/canada",
 
     hero: {
       image: "https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg",
@@ -276,6 +292,16 @@ export const countriesData = {
 
   uk: {
     name: "United Kingdom",
+    image: "/countries/UK.avif",
+    flag: "/flags/UK-Flag.png",
+    desc: "Short duration courses & rich heritage.",
+    features: [
+      "Home to world-renowned Ivy League-equivalent universities.",
+      "2-year Graduate Route post-study work permit.",
+      "Intensive 1-year Master's programs saving time and tuition.",
+      "Global hub for finance, arts, and cutting-edge technology.",
+      "Extensive scholarship opportunities for international students.",
+    ],      path: "/countries/uk",
 
     hero: {
       image:
@@ -424,9 +450,19 @@ export const countriesData = {
 
   usa: {
     name: "United States",
-
+    image: "/countries/USA.jpg",
+    flag: "/flags/USA-Flag.avif",
+    desc: "The global gold standard of education.",
+    path: "/countries/usa",
+    features: [
+      "Home to the highest number of top-ranked global universities.",
+      "STEM OPT extension allowing up to 3 years of work.",
+      "Unmatched research facilities and funding opportunities.",
+      "Diverse campus life with students from every corner of the globe.",
+      "Focus on holistic development and flexible curriculum.",
+    ],
     hero: {
-      image: "https://picsum.photos/seed/usa1/1600/900",
+      image: "https://leapscholar.com/blog/wp-content/uploads/2022/04/shutterstock_57571180-min.jpg",
       subtitle:
         "Study in the world’s leading education destination with unmatched academic and career opportunities.",
     },
@@ -570,9 +606,19 @@ export const countriesData = {
 
   germany: {
     name: "Germany",
-
+    image: "/countries/Germany.jpeg",
+    flag: "/flags/Germany-Flag.avif",
+    desc: "Free education & engineering excellence.",
+    path: "/countries/germany",
+    features: [
+      "No or very low tuition fees at public universities.",
+      "Global leader in Engineering, Technology, and Innovation.",
+      "18-month post-study work visa to find a career.",
+      "Strong economy with high demand for skilled professionals.",
+      "Rich cultural experience in the heart of Europe.",
+    ],
     hero: {
-      image: "https://picsum.photos/seed/germany1/1600/900",
+      image: "https://img.freepik.com/free-photo/cityscape-frankfurt-covered-modern-buildings-sunset-germany_181624-12287.jpg?semt=ais_hybrid&w=740&q=80",
       subtitle:
         "Study in Germany with world-class education, low tuition fees, and strong career opportunities in Europe.",
     },
@@ -684,10 +730,20 @@ export const countriesData = {
 
   ireland: {
     name: "Ireland",
-
+    image: "/countries/Ireland.jpg",
+    flag: "/flags/Ireland-Flag.avif",
+    path: "/countries/ireland",
+    desc: "Europe's tech hub with great post-study work.",
+    features: [
+      "European headquarters for Google, Apple, and Meta.",
+      "2-year stay-back option for postgraduate students.",
+      "Only English-speaking country in the Eurozone.",
+      "One of the world's most friendly and safest countries.",
+      "Rapidly growing economy with vast networking potential.",
+    ],
     hero: {
       image:
-        "https://images.unsplash.com/photo-1549918864-48ac978761a4?q=80&w=2000&auto=format&fit=crop",
+        "https://www.tripsavvy.com/thmb/rm6kQ3GQvETDCBGCwac8yCU8Spc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/CorkCity-5b8800b8c9e77c007b1e3eb7.jpg",
       subtitle:
         "Study in Ireland, a fast-growing education hub in Europe known for innovation, technology, and global career opportunities.",
     },
@@ -833,10 +889,19 @@ export const countriesData = {
 
   singapore: {
     name: "Singapore",
-
+    features: [
+      "Top-ranked universities in Asia with global reputation.",
+      "Strategic location as a global business and finance hub.",
+      "Strong industry connections and internship opportunities.",
+      "High employability and career growth prospects.",
+      "Safe, modern, and highly developed urban environment.",
+    ], image: "/countries/USA.jpg",
+    flag: "/flags/Singapore-Flag.avif",
+    desc: "Asia’s education hub with strong industry and career opportunities.",
+    path: "/countries/usa",
     hero: {
       image:
-        "https://images.unsplash.com/photo-1508962914676-134849a727f0?q=80&w=2000&auto=format&fit=crop",
+        "https://t4.ftcdn.net/jpg/02/09/82/45/360_F_209824591_K05Tob490TmBlTekkPlNrxh1Hy7IKMTU.jpg",
       subtitle:
         "Study in Asia’s global education hub with world-class universities and strong career opportunities.",
     },
@@ -919,7 +984,17 @@ export const countriesData = {
 
   malaysia: {
     name: "Malaysia",
-
+    image: "/countries/Malaysia.jpg",
+    flag: "/flags/Malaysia-Flag.jpg",
+    desc: "Affordable excellence & cultural diversity.",
+    path: "/countries/malaysia",
+    features: [
+      "High-quality education at a fraction of Western costs.",
+      "Twining programs with top UK and Australian universities.",
+      "Low cost of living with a high standard of modern infrastructure.",
+      "English-speaking environment in a multicultural society.",
+      "Simplified visa procedures and high visa approval rates.",
+    ],
     hero: {
       image:
         "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=2000&auto=format&fit=crop",
@@ -1016,7 +1091,16 @@ export const countriesData = {
 
   uae: {
     name: "UAE (Dubai)",
-
+    features: [
+      "International campuses of top UK, US, and European universities.",
+      "Tax-free income opportunities after graduation.",
+      "Modern infrastructure with a fast-growing job market.",
+      "Flexible visa options including post-study work opportunities.",
+      "Safe and culturally diverse environment for students.",
+    ], image: "/countries/Germany.jpeg",
+    flag: "/flags/UAE-Flag.avif",
+    desc: "Global campuses, tax-free careers & modern city lifestyle.",
+    path: "/countries/germany",
     hero: {
       image:
         "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2000&auto=format&fit=crop",
@@ -1127,7 +1211,16 @@ export const countriesData = {
 
   newzealand: {
     name: "New Zealand",
-
+    features: [
+      "Globally recognized universities with high teaching standards.",
+      "Post-study work visa up to 3 years for eligible students.",
+      "Safe, peaceful, and welcoming environment for international students.",
+      "Hands-on learning with strong industry integration.",
+      "Work up to 20 hours/week during studies and full-time during holidays.",
+    ] ,image: "/countries/Germany.jpeg",
+    flag: "/flags/NewZealand-Flag.avif",
+    desc: "Safe, peaceful study destination with great work-life balance.",
+    path: "/countries/germany",
     hero: {
       image:
         "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?q=80&w=2000&auto=format&fit=crop",
@@ -1243,7 +1336,15 @@ export const countriesData = {
 
   europe: {
     name: "Europe",
-
+    features: [
+      "Affordable or low-cost education in many countries (e.g., Germany).",
+      "Wide range of English-taught programs across disciplines.",
+      "Access to multiple countries with a single student visa (Schengen zone).",
+      "Strong emphasis on research, innovation, and academic excellence.",
+      "Opportunities for part-time work and post-study stay options.",
+    ], image: "/countries/Germany.jpeg",
+    flag: "/flags/Europe-Flag.jpg",
+    desc: "Affordable education with diverse cultures & global exposure.",    path: "/countries/germany",
     hero: {
       image: "https://cdn.wallpapersafari.com/82/13/C7UuWj.jpg",
       subtitle:
