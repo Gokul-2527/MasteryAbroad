@@ -15,9 +15,41 @@ import {
   Users,
   Award,
   ChevronRight,
+  Wrench,
+  GitBranch,
+  TrendingUp,
+  Globe,
 } from "lucide-react";
-
+import { coursesData } from "@/data/courses";
+import { useParams } from "next/navigation";
+import { BiHealth } from "react-icons/bi";
+import { GiHealthCapsule, GiHealthNormal } from "react-icons/gi";
+const iconMap = {
+  briefcase: <Briefcase className="w-6 h-6" />,
+  lightbulb: <Lightbulb className="w-6 h-6" />,
+  book: <BookOpen className="w-6 h-6" />,
+  wrench: <Wrench className="w-6 h-6" />,
+  branch: <GitBranch className="w-6 h-6" />,
+  health: <GiHealthNormal className="w-6 h-6" />,
+};
+const benefitIconMap = {
+  globe: <Globe className="w-5 h-5" />,
+  book: <BookOpen className="w-5 h-5" />,
+  briefcase: <Briefcase className="w-5 h-5" />,
+  growth: <TrendingUp className="w-5 h-5" />,
+  wrench: <Wrench className="w-5 h-5" />,
+  branch: <GitBranch className="w-5 h-5" />,
+  idea: <Lightbulb className="w-5 h-5" />,
+};
 export default function UndergraduateDetails() {
+  const params = useParams();
+  const courseKey = params.course as string;
+
+  const data = coursesData[courseKey as keyof typeof coursesData];
+
+  if (!data) return <div className="p-10">{data} Courses not found</div>;
+  const fields = data?.popularFields || [];
+  const whyChoose = data?.whyChoose || {};
   const requirements = [
     {
       title: "Academic Transcripts",
@@ -38,33 +70,6 @@ export default function UndergraduateDetails() {
       title: "Financial Proof",
       desc: "Evidence of funds to cover tuition fees and living expenses for the first year.",
       icon: <Award className="w-5 h-5" />,
-    },
-  ];
-
-  const popularMajors = [
-    {
-      title: "Business & Finance",
-      icon: <Briefcase className="w-6 h-6" />,
-      color: "from-blue-500 to-cyan-500",
-      jobs: ["Investment Banking", "Consulting", "Entrepreneurship"],
-    },
-    {
-      title: "Engineering & Tech",
-      icon: <Lightbulb className="w-6 h-6" />,
-      color: "from-orange-500 to-red-500",
-      jobs: ["Software Dev", "AI/ML", "Robotics"],
-    },
-    {
-      title: "Health Sciences",
-      icon: <CheckCircle2 className="w-6 h-6" />,
-      color: "from-emerald-500 to-teal-500",
-      jobs: ["Medicine", "Pharmacy", "Biotech"],
-    },
-    {
-      title: "Arts & Design",
-      icon: <BookOpen className="w-6 h-6" />,
-      color: "from-purple-500 to-pink-500",
-      jobs: ["Graphic Design", "Architecture", "Fine Arts"],
     },
   ];
 
@@ -124,50 +129,74 @@ export default function UndergraduateDetails() {
 
       <section className="relative overflow-hidden bg-gradient-to-br from-gray-50 via-white to-blue-50/30 pt-5 pb-20">
         <div className="absolute inset-0 bg-grid-gray-900/[0.02] -z-10" />
+
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
+            {/* LEFT */}
             <div>
-              {" "}
-             <div className="flex flex-row gap-5"> <nav className="flex items-center gap-2 text-sm font-medium text-gray-400 mb-6">
-                <span className="hover:text-blue-600 cursor-pointer">Home</span>
-                <span>/</span>
-                <span className="text-blue-600">Our Courses</span>
-              </nav>
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 rounded-full text-blue-700 text-sm font-medium mb-6">
-                <GraduationCap className="w-4 h-4" />
-                <span>Bachelor's Programs</span>
-              </div></div>
+              <div className="flex flex-row gap-5">
+                {/* Breadcrumb */}
+                <nav className="flex items-center gap-2 text-sm font-medium text-gray-400 mb-6">
+                  <span className="hover:text-blue-600 cursor-pointer">
+                    Home
+                  </span>
+                  <span>/</span>
+
+                  <span className="text-blue-600">Our Courses</span>
+                </nav>
+
+                {/* Badge */}
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 rounded-full text-blue-700 text-sm font-medium mb-6">
+                  <GraduationCap className="w-4 h-4" />
+                  <span>{data?.hero?.badge}</span>
+                </div>
+              </div>
+
+              {/* Title */}
               <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
-                Shape Your Future with a{" "}
+                {data?.hero?.title?.normal}{" "}
                 <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
-                  Global Degree
+                  {data?.hero?.title?.highlight}
                 </span>
               </h1>
+
+              {/* Description */}
               <p className="text-xl text-gray-600 leading-relaxed mb-8">
-                Launch your international career with a world-class
-                undergraduate education. Join 1000+ students who've taken the
-                leap.
+                {data?.hero?.description}
               </p>
+
+              {/* Buttons */}
               <div className="flex flex-wrap gap-4">
                 <button className="group bg-blue-600 text-white px-8 py-4 rounded-2xl font-semibold hover:bg-blue-700 transition-all flex items-center gap-2 shadow-lg shadow-blue-200">
                   Explore Programs
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
+
                 <button className="bg-white text-gray-700 px-8 py-4 rounded-2xl font-semibold border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all">
                   Free Consultation
                 </button>
               </div>
             </div>
 
+            {/* RIGHT */}
             <div className="grid grid-cols-2 gap-4">
+              {/* Duration */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
                 <Clock className="text-blue-600 mb-3" size={28} />
                 <p className="text-sm text-gray-500 font-medium uppercase tracking-wide">
                   Duration
                 </p>
-                <p className="text-xl font-bold text-gray-900">3 – 4 Years</p>
+
+                <p className="text-xl font-bold text-gray-900">
+                  {typeof data?.duration === "string"
+                    ? data.duration
+                    : Object.values(data?.duration || {}).join(" / ")}
+                </p>
+
                 <p className="text-sm text-gray-500 mt-1">Full-time study</p>
               </div>
+
+              {/* Recognition (static for now) */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
                 <Globe2 className="text-green-600 mb-3" size={28} />
                 <p className="text-sm text-gray-500 font-medium uppercase tracking-wide">
@@ -178,14 +207,17 @@ export default function UndergraduateDetails() {
                   Internationally accredited
                 </p>
               </div>
+
+              {/* Ideal For */}
               <div className="col-span-2 bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-2xl shadow-xl text-white">
                 <GraduationCap className="text-blue-200 mb-3" size={28} />
+
                 <p className="text-blue-100 text-sm font-medium uppercase tracking-wide">
                   Ideal For
                 </p>
+
                 <p className="text-lg font-medium leading-relaxed">
-                  Recent high school graduates ready to build a strong
-                  foundation for their global career journey.
+                  {data?.idealFor}
                 </p>
               </div>
             </div>
@@ -193,7 +225,7 @@ export default function UndergraduateDetails() {
         </div>
       </section>
 
-      {/* Requirements Section */}
+      {/* Requirements Section
       <section className="py-24 max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
           <div>
@@ -232,7 +264,7 @@ export default function UndergraduateDetails() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Popular Majors Section */}
       <section className="py-24 bg-gray-50">
@@ -251,7 +283,7 @@ export default function UndergraduateDetails() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {popularMajors.map((major, i) => (
+            {fields.map((major, i) => (
               <div
                 key={i}
                 className="group bg-white rounded-2xl p-6 hover:shadow-xl transition-all cursor-pointer border border-gray-100"
@@ -259,11 +291,13 @@ export default function UndergraduateDetails() {
                 <div
                   className={`w-14 h-14 rounded-xl bg-gradient-to-br ${major.color} flex items-center justify-center mb-5 text-white shadow-lg`}
                 >
-                  {major.icon}
+                  {iconMap[major.icon as keyof typeof iconMap]}
                 </div>
+
                 <h4 className="text-xl font-bold text-gray-900 mb-3">
                   {major.title}
                 </h4>
+
                 <div className="flex flex-wrap gap-2 mb-4">
                   {major.jobs.map((job, idx) => (
                     <span
@@ -274,6 +308,7 @@ export default function UndergraduateDetails() {
                     </span>
                   ))}
                 </div>
+
                 <button className="text-blue-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
                   Explore Programs
                   <ArrowRight className="w-4 h-4" />
@@ -285,7 +320,7 @@ export default function UndergraduateDetails() {
       </section>
 
       {/* Top Universities */}
-      <section className="py-24 max-w-7xl mx-auto px-6">
+      {/* <section className="py-24 max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
           <div>
             <span className="text-blue-600 font-semibold text-sm uppercase tracking-wider">
@@ -326,7 +361,7 @@ export default function UndergraduateDetails() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Why Choose Section */}
       <section className="py-24 bg-gradient-to-br from-blue-600 to-blue-700">
@@ -336,20 +371,24 @@ export default function UndergraduateDetails() {
               <span className="text-blue-200 font-semibold text-sm uppercase tracking-wider">
                 Why Choose This Path
               </span>
+
               <h2 className="text-3xl md:text-4xl font-bold text-white mt-2 mb-6">
-                Why Start with a Bachelor's Abroad?
+                {whyChoose?.title}
               </h2>
+
               <p className="text-blue-100 text-lg leading-relaxed mb-8">
-                Studying abroad for your undergraduate degree allows you to
-                adapt to a new culture early, master a foreign language, and
-                build a network that will last a lifetime. It's the most
-                comprehensive way to transform your global outlook.
+                {whyChoose?.description}
               </p>
+
               <div className="grid sm:grid-cols-2 gap-4">
-                {benefits.map((benefit, i) => (
+                {whyChoose?.benefits?.map((benefit, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center text-white flex-shrink-0">
-                      {benefit.icon}
+                      {
+                        benefitIconMap[
+                          benefit.icon as keyof typeof benefitIconMap
+                        ]
+                      }
                     </div>
                     <div>
                       <p className="font-semibold text-white">
@@ -374,6 +413,7 @@ export default function UndergraduateDetails() {
                   Get personalized guidance from our education experts
                 </p>
               </div>
+
               <div className="space-y-4">
                 <button className="w-full bg-white text-blue-600 px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition-all">
                   Book Free Counseling

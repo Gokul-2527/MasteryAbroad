@@ -13,7 +13,21 @@ import {
   Phone,
   ArrowRight,
   GraduationCap,
+  Briefcase,
+  FlaskConical,
+  Award,
+  Wrench,
+  GitBranch,
 } from "lucide-react";
+
+type CourseKey =
+  | "undergraduate"
+  | "postgraduate"
+  | "research"
+  | "hnd"
+  | "diploma"
+  | "vet"
+  | "pathway";
 
 export default function Navbar() {
   const [countryOpen, setCountryOpen] = useState(false);
@@ -39,14 +53,31 @@ export default function Navbar() {
     { name: "Ireland", flag: "🇮🇪", path: "/countries/ireland" },
     { name: "USA", flag: "🇺🇸", path: "/countries/usa" },
   ];
-
-  const courses = [
-    { name: "Business & Finance", icon: "💼", path: "/courses" },
-    { name: "Computer Science", icon: "💻", path: "/courses" },
-    { name: "Engineering", icon: "⚙️", path: "/courses" },
-    { name: "Healthcare", icon: "🏥", path: "/courses" },
-    { name: "Data Science", icon: "📊", path: "/courses" },
-    { name: "Arts & Design", icon: "🎨", path: "/courses" },
+  const courseIcons: Record<CourseKey, React.ReactNode> = {
+    undergraduate: <GraduationCap />,
+    postgraduate: <Briefcase />,
+    research: <FlaskConical />,
+    hnd: <Award />,
+    diploma: <BookOpen />,
+    vet: <Wrench />,
+    pathway: <GitBranch />,
+  };
+  const courses: { name: string; path: string; key: CourseKey }[] = [
+    {
+      name: "Undergraduation",
+      path: "/courses/undergraduate",
+      key: "undergraduate",
+    },
+    {
+      name: "Post graduation",
+      path: "/courses/postgraduate",
+      key: "postgraduate",
+    },
+    { name: "Research Options", path: "/courses/research", key: "research" },
+    { name: "HND", path: "/courses/hnd", key: "hnd" },
+    { name: "Diplomas", path: "/courses/diploma", key: "diploma" },
+    { name: "Vocational", path: "/courses/vet", key: "vet" },
+    { name: "Twinning Programs", path: "/courses/pathway", key: "pathway" },
   ];
 
   const navItems = [
@@ -185,7 +216,9 @@ export default function Navbar() {
                         href={course.path}
                         className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group"
                       >
-                        <span className="text-xl">{course.icon}</span>
+                        <span className="w-6 h-6 text-blue-600">
+                          {courseIcons[course.key]}
+                        </span>
                         <span className="flex-1 text-sm font-medium text-gray-700 group-hover:text-blue-600">
                           {course.name}
                         </span>
@@ -297,7 +330,9 @@ export default function Navbar() {
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-50 transition-colors"
                     >
-                      <span>{course.icon}</span>
+                      <span className="w-6 h-6 text-blue-600">
+                        {courseIcons[course.key]}
+                      </span>
                       <span className="text-sm text-gray-600">
                         {course.name}
                       </span>
