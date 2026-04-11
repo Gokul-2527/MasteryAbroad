@@ -87,12 +87,12 @@ export default function CountryPage() {
           </div>
 
           <div className="lg:w-1/3 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[350px] aspect-[4/3]">
+            <div className="relative w-full max-w-87.5 aspect-4/3">
               <Image
                 src={data.intro.image}
                 alt={data.name}
                 fill
-                className="object-cover rounded-[2rem] shadow-xl border-8 border-gray-50"
+                className="object-cover rounded-4xl shadow-xl border-8 border-gray-50"
                 sizes="(max-width: 768px) 100vw, 33vw"
               />
             </div>
@@ -138,7 +138,7 @@ export default function CountryPage() {
                   className="object-cover"
                   sizes="25vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4">
                   <p className="text-xs font-bold text-blue-400 uppercase mb-1">
                     {uni.rank}
@@ -232,7 +232,7 @@ export default function CountryPage() {
               </ul>
             </div>
 
-            <div className="md:col-span-2 flex flex-col gap-6">
+            <div className="md:col-span-2 flex flex-col gap-6  justify-center">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="bg-blue-600 p-8 rounded-3xl text-white">
                   <p className="text-blue-100 text-sm font-medium mb-1">
@@ -255,7 +255,7 @@ export default function CountryPage() {
                 </div>
               </div>
 
-              <div className="bg-white p-8 rounded-3xl border border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-6 shadow-sm">
+              {/* <div className="bg-white p-8 rounded-3xl border border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-6 shadow-sm">
                 <div className="text-center sm:text-left">
                   <h4 className="font-bold text-gray-900">
                     Scholarship Opportunities
@@ -268,7 +268,7 @@ export default function CountryPage() {
                 <button className="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap">
                   Check Eligibility
                 </button>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -290,7 +290,7 @@ export default function CountryPage() {
           {data.institutes.map((uni, i) => (
             <div
               key={i}
-              className="group relative h-[450px] w-full rounded-[2.5rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+              className="group relative h-112.5 w-full rounded-[2.5rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
             >
               <Image
                 src={uni.img}
@@ -299,7 +299,7 @@ export default function CountryPage() {
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500" />
 
               <div className="absolute top-6 left-6">
                 <span className="bg-white/20 backdrop-blur-md text-white text-xs font-bold px-4 py-1.5 rounded-full border border-white/30 uppercase tracking-widest">

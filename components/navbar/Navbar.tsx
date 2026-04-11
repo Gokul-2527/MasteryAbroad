@@ -80,7 +80,7 @@ export default function Navbar() {
                   className=""
                 />
               </div>
-              <span className="text-xl capitalize font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
+              <span className="text-xl capitalize font-bold bg-linear-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
                 MASTERYABROAD
               </span>
             </Link>
@@ -206,12 +206,12 @@ export default function Navbar() {
                 {/* <User className="w-4 h-4" />
                 Sign In */}
               </Link>
-              <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
+              <button className="group relative overflow-hidden bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
                 <span className="relative z-10 flex items-center gap-2">
                   Apply Now
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-700 to-cyan-700 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-linear-to-r from-blue-700 to-cyan-700 opacity-0 group-hover:opacity-100 transition-opacity" />
               </button>
             </div>
 
@@ -316,7 +316,7 @@ export default function Navbar() {
                   {/* <User className="w-4 h-4" />
                   Sign In */}
                 </Link>
-                <button className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
+                <button className="w-full bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
                   Apply Now
                 </button>
               </div>
