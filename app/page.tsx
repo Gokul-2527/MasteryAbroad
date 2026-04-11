@@ -315,9 +315,12 @@ export default function Home() {
               <button className="primary-bg hover:btn-gold text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105">
                 Book Free Consultation
               </button>
-              <button className="border border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition-all">
+              <Link
+                href="/courses/undergraduate"
+                className="border border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition-all"
+              >
                 Explore Programs
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -374,10 +377,13 @@ export default function Home() {
 
           {/* Bottom CTA */}
           <div className="text-center mt-12">
-            <button className="inline-flex items-center gap-2 px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 hover:shadow-xl">
+            <Link
+              href="/courses/undergraduate"
+              className="inline-flex items-center gap-2 px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 hover:shadow-xl"
+            >
               View All Programs
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </Link>
           </div>
         </div>
 
@@ -607,9 +613,12 @@ export default function Home() {
                 hubs.
               </p>
             </div>
-            <button className="mt-6 md:mt-0 text-blue-600 font-bold border-b-2 border-blue-600 pb-1">
+            <Link
+              href="/countries/canada"
+              className="mt-6 md:mt-0 text-blue-600 font-bold border-b-2 border-blue-600 pb-1"
+            >
               View All Destinations
-            </button>
+            </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
