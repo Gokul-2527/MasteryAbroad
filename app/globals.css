@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "../styles/theme.css";
+
+/* Put custom classes inside layer */
+@layer utilities {
+  .primary-bg {
+    background-color: var(--primary);
+  }
+
+  .primary-text {
+    color: var(--primary);
+  }
+
+  .gold-bg {
+    background-color: var(--gold);
+  }
+
+  .gold-text {
+    color: var(--gold-medium);
+  }
+
+  .gold-gradient {
+    background: linear-gradient(
+      90deg,
+      var(--gold-light),
+      var(--gold-medium),
+      var(--gold-dark)
+    );
+  }
+
+  .btn-gold {
+    background-color: var(--gold-medium);
+    color: #030035;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  .btn-gold:hover {
+    background-color: var(--gold-dark);
+    color: white;
+  }
+}
