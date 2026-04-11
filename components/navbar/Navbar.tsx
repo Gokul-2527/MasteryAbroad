@@ -32,12 +32,12 @@ export default function Navbar() {
   }, []);
 
   const countries = [
-    { name: "Canada", flag: "🇨🇦", path: "/countries" },
-    { name: "United Kingdom", flag: "🇬🇧", path: "/countries" },
-    { name: "Australia", flag: "🇦🇺", path: "/countries" },
-    { name: "Germany", flag: "🇩🇪", path: "/countries" },
-    { name: "Ireland", flag: "🇮🇪", path: "/countries" },
-    { name: "USA", flag: "🇺🇸", path: "/countries" },
+    { name: "Canada", flag: "🇨🇦", path: "/countries/canada" },
+    { name: "United Kingdom", flag: "🇬🇧", path: "/countries/uk" },
+    { name: "Australia", flag: "🇦🇺", path: "/countries/australia" },
+    { name: "Germany", flag: "🇩🇪", path: "/countries/germany" },
+    { name: "Ireland", flag: "🇮🇪", path: "/countries/ireland" },
+    { name: "USA", flag: "🇺🇸", path: "/countries/usa" },
   ];
 
   const courses = [

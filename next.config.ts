@@ -25,6 +25,15 @@ const nextConfig = {
         pathname: '**',
       },
     ],
+     domains: [
+      "static.sliit.lk",
+      "www.uvic.ca",
+      "images.unsplash.com",
+      "c8.alamy.com",
+      "www.monash.edu",
+      "www.uwa.edu.au",
+      "www.adelaide.edu.au",
+    ],
   },
 }
 
