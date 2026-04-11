@@ -28,6 +28,7 @@ import worldRotate from "../assets/lottie/World-rotation.json";
 import worldMap from "../assets/lottie/World-map.json";
 import Lottie from "lottie-react";
 import { BsPassport } from "react-icons/bs";
+import Link from "next/link";
 export default function Home() {
   const courses = [
     {
@@ -198,6 +199,7 @@ export default function Home() {
       image: "/countries/canada.jpg",
       flag: "/flags/Canada-Flag.png",
       desc: "PR opportunities & top-tier tech hubs.",
+      path: "/countries/canada",
       features: [
         "World-class universities with globally recognized qualifications.",
         "3-year post-study work visa for eligible graduates.",
@@ -211,6 +213,7 @@ export default function Home() {
       image: "/countries/UK.avif",
       flag: "/flags/UK-Flag.png",
       desc: "Short duration courses & rich heritage.",
+      path: "/countries/uk",
       features: [
         "Home to world-renowned Ivy League-equivalent universities.",
         "2-year Graduate Route post-study work permit.",
@@ -224,6 +227,7 @@ export default function Home() {
       image: "/countries/Malaysia.jpg",
       flag: "/flags/Malaysia-Flag.jpg",
       desc: "Affordable excellence & cultural diversity.",
+      path: "/countries/malaysia",
       features: [
         "High-quality education at a fraction of Western costs.",
         "Twining programs with top UK and Australian universities.",
@@ -237,6 +241,7 @@ export default function Home() {
       image: "/countries/Germany.jpeg",
       flag: "/flags/Germany-Flag.avif",
       desc: "Free education & engineering excellence.",
+      path: "/countries/germany",
       features: [
         "No or very low tuition fees at public universities.",
         "Global leader in Engineering, Technology, and Innovation.",
@@ -249,6 +254,7 @@ export default function Home() {
       name: "Ireland",
       image: "/countries/Ireland.jpg",
       flag: "/flags/Ireland-Flag.avif",
+      path: "/countries/ireland",
       desc: "Europe's tech hub with great post-study work.",
       features: [
         "European headquarters for Google, Apple, and Meta.",
@@ -263,6 +269,7 @@ export default function Home() {
       image: "/countries/USA.jpg",
       flag: "/flags/USA-Flag.avif",
       desc: "The global gold standard of education.",
+      path: "/countries/usa",
       features: [
         "Home to the highest number of top-ranked global universities.",
         "STEM OPT extension allowing up to 3 years of work.",
@@ -277,10 +284,11 @@ export default function Home() {
     { title: "Success Story", value: "1,000+", icon: <AwardIcon /> },
     { title: "Country Programs", value: "14+", icon: <BsPassport /> },
   ];
+
   return (
     <main className="bg-white">
       {/* HERO SECTION - Refined with Glassmorphism */}
-      <section className="relative h-[85vh] min-h-[600px] flex items-center overflow-hidden">
+      <section className="relative h-[85vh] min-h-150 flex items-center overflow-hidden">
         <Image
           src={require("../assets/images/Hero-section-2.avif")}
           alt="Hero"
@@ -288,7 +296,7 @@ export default function Home() {
           priority
           className="object-cover scale-105" // Slight scale for depth
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-r from-black/80 via-black/40 to-transparent" />
 
         <div className="relative max-w-7xl mx-auto px-6 w-full">
           <div className="max-w-2xl backdrop-blur-sm bg-white/10 p-8 rounded-3xl border border-white/20">
@@ -315,7 +323,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
+      <section className="py-24 bg-linear-to-b from-gray-50 to-white">
         <div className="max-w-7xl mx-auto px-6">
           {/* Header */}
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -386,9 +394,9 @@ export default function Home() {
       <section className="relative py-24 overflow-hidden bg-white">
         {/* Background Pattern */}
         <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-50 via-white to-gray-50" />
-          <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-blue-200 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-blue-200 to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-b from-gray-50 via-white to-gray-50" />
+          <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-blue-200 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-blue-200 to-transparent" />
         </div>
 
         {/* Decorative Elements */}
@@ -406,7 +414,7 @@ export default function Home() {
             </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
               Key Benefits for{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
                 International Students
               </span>
             </h2>
@@ -425,17 +433,17 @@ export default function Home() {
               >
                 {/* Hover Gradient Background */}
                 <div
-                  className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${item.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
+                  className={`absolute inset-0 rounded-2xl bg-linear-to-br ${item.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}
                 />
 
                 {/* Top Gradient Border */}
                 <div
-                  className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${item.gradient} rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left`}
+                  className={`absolute top-0 left-0 right-0 h-1 bg-linear-to-r ${item.gradient} rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left`}
                 />
 
                 {/* Icon Container */}
                 <div
-                  className={`relative w-14 h-14 rounded-xl bg-gradient-to-br ${item.gradient} p-[1px] mb-6 group-hover:scale-110 transition-transform duration-300`}
+                  className={`relative w-14 h-14 rounded-xl bg-linear-to-br ${item.gradient} p-px mb-6 group-hover:scale-110 transition-transform duration-300`}
                 >
                   <div className="w-full h-full rounded-xl bg-white flex items-center justify-center group-hover:bg-transparent transition-colors duration-300">
                     <div
@@ -455,7 +463,7 @@ export default function Home() {
                 </p>
 
                 {/* Stat Badge */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-gray-50 rounded-full group-hover:bg-gradient-to-r group-hover:from-blue-50 group-hover:to-cyan-50 transition-all duration-300">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-gray-50 rounded-full group-hover:bg-linear-to-r group-hover:from-blue-50 group-hover:to-cyan-50 transition-all duration-300">
                   <TrendingUp className="w-3 h-3 text-blue-600" />
                   <span className="text-xs font-semibold text-gray-700 group-hover:text-blue-600">
                     {item.stat} {item.statLabel}
@@ -463,7 +471,7 @@ export default function Home() {
                 </div>
 
                 {/* Bottom Decorative Line */}
-                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-[2px] bg-gradient-to-r from-transparent via-blue-500 to-transparent group-hover:w-2/3 transition-all duration-500" />
+                <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-transparent via-blue-500 to-transparent group-hover:w-2/3 transition-all duration-500" />
               </div>
             ))}
           </div>
@@ -516,7 +524,7 @@ export default function Home() {
             {reviews.map((review, i) => (
               <div
                 key={i}
-                className="min-w-[300px] md:min-w-[450px] snap-center bg-white rounded-3xl p-8 shadow-xl shadow-blue-900/5 border border-gray-100 relative group transition-all duration-300 hover:-translate-y-2"
+                className="min-w-75 md:min-w-112.5 snap-center bg-white rounded-3xl p-8 shadow-xl shadow-blue-900/5 border border-gray-100 relative group transition-all duration-300 hover:-translate-y-2"
               >
                 {/* Floating Quote Icon */}
                 <div className="absolute top-8 right-8 text-blue-100 group-hover:text-blue-600 transition-colors duration-500">
@@ -608,7 +616,7 @@ export default function Home() {
             {countries.map((country, i) => (
               <div
                 key={i}
-                className="group relative rounded-3xl overflow-hidden shadow-xl h-[450px] bg-slate-900"
+                className="group relative rounded-3xl overflow-hidden shadow-xl h-112.5 bg-slate-900"
               >
                 {/* Background Image */}
                 <Image
@@ -619,7 +627,7 @@ export default function Home() {
                 />
 
                 {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-linear-to-t from-black via-black/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500" />
 
                 {/* Floating Flag */}
                 <div className="absolute top-6 right-6 z-10">
@@ -662,9 +670,17 @@ export default function Home() {
                   </div>
 
                   {/* Button */}
-                  <button className="w-full py-3 rounded-xl bg-white text-black font-bold text-sm transform translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 hover:bg-blue-600 hover:text-white">
-                    Explore {country.name}
-                  </button>
+                  <Link href={country.path}>
+                    <button className="group/btn relative px-6 py-3 bg-linear-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden">
+                      {/* Button shine effect */}
+                      <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/btn:translate-x-full transition-transform duration-700" />
+
+                      <div className="flex items-center gap-2 text-white font-semibold text-sm">
+                        <span>Explore {country.name}</span>
+                        <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 group-hover/btn:scale-110 transition-all duration-300" />
+                      </div>
+                    </button>
+                  </Link>
                 </div>
               </div>
             ))}
@@ -738,7 +754,7 @@ export default function Home() {
             </div>
 
             {/* Lottie Container */}
-            <div className="w-[300px] h-[300px] md:w-[450px] md:h-[450px] lg:scale-125 lg:translate-x-12">
+            <div className="w-75 h-75 md:w-112.5 md:h-112.5 lg:scale-125 lg:translate-x-12">
               <Lottie animationData={worldRotate} loop={true} />
             </div>
 
@@ -753,7 +769,7 @@ export default function Home() {
           <Lottie animationData={worldMap} loop={true} />
         </div>
       </section>
-      <section className="py-24 bg-gradient-to-br from-white to-gray-100 relative overflow-hidden">
+      <section className="py-24 bg-linear-to-br from-white to-gray-100 relative overflow-hidden">
         {/* Decorative Background Element */}
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-50 rounded-full blur-3xl opacity-50" />
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-50 rounded-full blur-3xl opacity-50" />

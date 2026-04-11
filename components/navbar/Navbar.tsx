@@ -52,7 +52,12 @@ export default function Navbar() {
     { name: "Germany", flag: "🇩🇪", path: "/countries/germany" },
     { name: "Ireland", flag: "🇮🇪", path: "/countries/ireland" },
     { name: "USA", flag: "🇺🇸", path: "/countries/usa" },
-  ];
+    { name: "Singapore", flag: "🇸🇬", path: "/countries/singapore" },
+    { name: "Malaysia", flag: "🇲🇾", path: "/countries/malaysia" },
+    { name: "UAE", flag: "🇦🇪", path: "/countries/uae" },
+    { name: "New Zealand", flag: "🇳🇿", path: "/countries/newzealand" },
+    { name: "Europe", flag: "🇪🇺", path: "/countries/europe" }
+];
   const courseIcons: Record<CourseKey, React.ReactNode> = {
     undergraduate: <GraduationCap />,
     postgraduate: <Briefcase />,

@@ -92,6 +92,7 @@ export default function CountryPage() {
                 src={data.intro.image}
                 alt={data.name}
                 fill
+                unoptimized
                 className="object-cover rounded-4xl shadow-xl border-8 border-gray-50"
                 sizes="(max-width: 768px) 100vw, 33vw"
               />
@@ -136,6 +137,7 @@ export default function CountryPage() {
                   alt={uni.name}
                   fill
                   className="object-cover"
+                  unoptimized
                   sizes="25vw"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent" />
@@ -225,7 +227,7 @@ export default function CountryPage() {
                   <li key={i} className="flex justify-between text-sm">
                     <span className="text-gray-500">{c.category}</span>
                     <span className="font-semibold text-gray-900">
-                      AUD {c.price}
+                       {c.price}
                     </span>
                   </li>
                 ))}
