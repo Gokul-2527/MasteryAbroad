@@ -19,6 +19,7 @@ import {
   Wrench,
   GitBranch,
 } from "lucide-react";
+import ContactForm from "../Modal/ContactForm";
 
 type CourseKey =
   | "undergraduate"
@@ -34,6 +35,7 @@ export default function Navbar() {
   const [courseOpen, setCourseOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
   const pathname = usePathname();
 
@@ -248,7 +250,10 @@ export default function Navbar() {
                 Sign In */}
               </Link>
               <button className="group relative overflow-hidden bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
-                <span className="relative z-10 flex items-center gap-2">
+                <span
+                  onClick={() => setOpen(true)}
+                  className="relative z-10 flex items-center gap-2"
+                >
                   Contact Now
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
@@ -359,7 +364,10 @@ export default function Navbar() {
                   {/* <User className="w-4 h-4" />
                   Sign In */}
                 </Link>
-                <button className="w-full bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
+                <button
+                  onClick={() => setOpen(true)}
+                  className="w-full bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg"
+                >
                   Contact Now
                 </button>
               </div>
@@ -367,7 +375,11 @@ export default function Navbar() {
           </div>
         </div>
       </nav>
-
+      <ContactForm
+        headerText="Get in touch"
+        open={open}
+        onClose={() => setOpen(false)}
+      />
       {/* Spacer to prevent content from hiding under fixed navbar */}
       <div className="h-16 lg:h-20" />
     </>

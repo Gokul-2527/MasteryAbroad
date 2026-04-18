@@ -19,9 +19,13 @@ import {
   GraduationCap,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { useState } from "react";
+import ContactForm from "@/components/Modal/ContactForm";
 
 export default function AboutPage() {
   const router = useRouter();
+  const [open, setOpen] = useState(false);
+
   const features = [
     {
       icon: <Globe className="w-6 h-6" />,
@@ -336,7 +340,10 @@ export default function AboutPage() {
               shape their future.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <button className="group bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-xl transition-all flex items-center gap-2">
+              <button
+                onClick={() => setOpen(true)}
+                className="group bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-xl transition-all flex items-center gap-2"
+              >
                 Book Free Consultation
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
@@ -352,6 +359,11 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <ContactForm
+        headerText="Book Free Consultation"
+        open={open}
+        onClose={() => setOpen(false)}
+      />
     </div>
   );
 }

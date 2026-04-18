@@ -26,6 +26,8 @@ import Link from "next/link";
 import { coursesData } from "@/data/courses";
 import { useRouter } from "next/navigation";
 import { countriesData } from "@/data/countries";
+import { useState } from "react";
+import ContactForm from "@/components/Modal/ContactForm";
 
 const iconMap: Record<string, React.ReactNode> = {
   briefcase: <Briefcase />,
@@ -38,6 +40,8 @@ const iconMap: Record<string, React.ReactNode> = {
 };
 export default function Home() {
   const router = useRouter();
+  const [open, setOpen] = useState(false);
+
   const visibleCourses = Object.entries(coursesData)
     .slice(0, 3)
     .map(([key, course]) => ({
@@ -189,7 +193,10 @@ export default function Home() {
               universities.
             </p>
             <div className="flex gap-4">
-              <button className="primary-bg hover:btn-gold text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105">
+              <button
+                onClick={() => setOpen(true)}
+                className="primary-bg hover:btn-gold text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105"
+              >
                 Book Free Consultation
               </button>
               <Link
@@ -202,7 +209,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="py-24 bg-linear-to-b from-gray-50 to-white">
         <div className="max-w-7xl mx-auto px-6">
           {/* Header */}
@@ -275,7 +281,6 @@ export default function Home() {
           }
         `}</style>
       </section>
-
       <section className="relative py-24 overflow-hidden bg-white">
         {/* Background Pattern */}
         <div className="absolute inset-0">
@@ -730,7 +735,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section>{" "}
+      <ContactForm
+        headerText="Book Free Consultation"
+        open={open}
+        onClose={() => setOpen(false)}
+      />
     </main>
   );
 }
