@@ -56,8 +56,9 @@ export default function Navbar() {
     { name: "Malaysia", flag: "🇲🇾", path: "/countries/malaysia" },
     { name: "UAE", flag: "🇦🇪", path: "/countries/uae" },
     { name: "New Zealand", flag: "🇳🇿", path: "/countries/newzealand" },
-    { name: "Europe", flag: "🇪🇺", path: "/countries/europe" }
-];
+    { name: "Europe", flag: "🇪🇺", path: "/countries/europe" },
+    { name: "France", flag: "FR", path: "/countries/france" },
+  ];
   const courseIcons: Record<CourseKey, React.ReactNode> = {
     undergraduate: <GraduationCap />,
     postgraduate: <Briefcase />,

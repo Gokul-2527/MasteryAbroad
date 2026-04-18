@@ -41,6 +41,7 @@ export default function Footer() {
     { name: "UAE - Dubai", path: "/countries/uae" },
     { name: "UK", path: "/countries/uk" },
     { name: "USA", path: "/countries/usa" },
+    { name: "France", path: "/countries/france" },
   ];
 
   const quickLinks = [
@@ -133,7 +134,7 @@ export default function Footer() {
                 <Link
                   key={country.name}
                   href={country.path}
-                  className="text-blue-100/60 hover:text-blue-400 text-sm flex items-center gap-2 group transition"
+                  className="text-blue-100/60 hover:text-white text-sm flex items-center gap-2 group transition"
                 >
                   <span className="w-1 h-1 bg-blue-500 rounded-full opacity-0 group-hover:opacity-100 transition" />
                   {country.name}

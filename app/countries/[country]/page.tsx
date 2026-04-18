@@ -89,7 +89,7 @@ export default function CountryPage() {
           <div className="lg:w-1/3 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-87.5 aspect-4/3">
               <Image
-                src={data.intro.image}
+                src={data?.intro?.image}
                 alt={data.name}
                 fill
                 unoptimized
