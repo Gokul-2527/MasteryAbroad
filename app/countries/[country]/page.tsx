@@ -327,11 +327,11 @@ export default function CountryPage() {
                   {uni.desc}
                 </p>
 
-                <div className="mt-6 flex items-center justify-between">
+                {/* <div className="mt-6 flex items-center justify-between">
                   <button className="text-white text-sm font-bold flex items-center gap-2 hover:text-blue-400 transition-colors">
                     View Programs <Award size={16} />
                   </button>
-                </div>
+                </div> */}
               </div>
             </div>
           ))}

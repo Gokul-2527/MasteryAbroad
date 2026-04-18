@@ -7,7 +7,8 @@ const nextConfig = {
       "static.sliit.lk",
       "www.uvic.ca",
       "c8.alamy.com",
-      "globxinternational.com"
+      "globxinternational.com",
+      "res.cloudinary.com"
     ],
     unoptimized: true,
   },
