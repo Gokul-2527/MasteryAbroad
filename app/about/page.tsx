@@ -18,8 +18,10 @@ import {
   Briefcase,
   GraduationCap,
 } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 export default function AboutPage() {
+  const router = useRouter();
   const features = [
     {
       icon: <Globe className="w-6 h-6" />,
@@ -338,8 +340,13 @@ export default function AboutPage() {
                 Book Free Consultation
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
-              <button className="bg-white text-gray-700 px-8 py-3 rounded-full font-semibold border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all">
-                Explore Programs
+              <button
+                onClick={() => {
+                  router.push("/countryLists");
+                }}
+                className="bg-white text-gray-700 px-8 py-3 rounded-full font-semibold border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all"
+              >
+                Explore Countries
               </button>
             </div>
           </div>

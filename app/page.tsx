@@ -49,48 +49,48 @@ export default function Home() {
       path: course.path,
     }));
 
-    const reviews = [
-      {
-        name: "Shivani Reddy",
-        university: "University of Toronto",
-        country: "Canada",
-        rating: 5,
-        image: "/students/People.jpg",
-        desc: "The entire process—from university selection to visa—was handled smoothly. Studying in Canada felt achievable with the right guidance.",
-      },
-      {
-        name: "Alfred George",
-        university: "Technical University of Munich",
-        country: "Germany",
-        rating: 5,
-        image: "/students/People.jpg",
-        desc: "I was unsure about studying in Germany, but the support I received made everything clear and manageable. Great experience overall.",
-      },
-      {
-        name: "Pavini Chowdary",
-        university: "University of Oxford",
-        country: "UK",
-        rating: 5,
-        image: "/students/People.jpg",
-        desc: "Guidance on applications and scholarships really helped me secure my place in the UK. The process felt structured and stress-free.",
-      },
-      {
-        name: "Bala Subramanian",
-        university: "University of Melbourne",
-        country: "Australia",
-        rating: 4,
-        image: "/students/People.jpg",
-        desc: "Very supportive team throughout my journey. From choosing the right course to settling in Australia, everything was handled well.",
-      },
-      {
-        name: "Saradhi Goud",
-        university: "Harvard University",
-        country: "USA",
-        rating: 5,
-        image: "/students/People.jpg",
-        desc: "Applying to top universities in the US was challenging, but the right mentorship made a huge difference in my success.",
-      },
-    ];
+  const reviews = [
+    {
+      name: "Shivani Reddy",
+      university: "University of Toronto",
+      country: "Canada",
+      rating: 5,
+      image: "/students/People.jpg",
+      desc: "The entire process—from university selection to visa—was handled smoothly. Studying in Canada felt achievable with the right guidance.",
+    },
+    {
+      name: "Alfred George",
+      university: "Technical University of Munich",
+      country: "Germany",
+      rating: 5,
+      image: "/students/People.jpg",
+      desc: "I was unsure about studying in Germany, but the support I received made everything clear and manageable. Great experience overall.",
+    },
+    {
+      name: "Pavini Chowdary",
+      university: "University of Oxford",
+      country: "UK",
+      rating: 5,
+      image: "/students/People.jpg",
+      desc: "Guidance on applications and scholarships really helped me secure my place in the UK. The process felt structured and stress-free.",
+    },
+    {
+      name: "Bala Subramanian",
+      university: "University of Melbourne",
+      country: "Australia",
+      rating: 4,
+      image: "/students/People.jpg",
+      desc: "Very supportive team throughout my journey. From choosing the right course to settling in Australia, everything was handled well.",
+    },
+    {
+      name: "Saradhi Goud",
+      university: "Harvard University",
+      country: "USA",
+      rating: 5,
+      image: "/students/People.jpg",
+      desc: "Applying to top universities in the US was challenging, but the right mentorship made a huge difference in my success.",
+    },
+  ];
   const Userbenefits = [
     {
       title: "Global Recognition",
@@ -447,7 +447,7 @@ export default function Home() {
                 {/* Student Info */}
                 <div className="flex items-center gap-4 border-t pt-6">
                   {/* <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-blue-600 p-0.5"> */}
-                    {/* <Image
+                  {/* <Image
                       src={review.image}
                       alt={review.name}
                       fill
@@ -679,10 +679,15 @@ export default function Home() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-bold text-lg shadow-lg shadow-blue-200 transition-all hover:-translate-y-1 active:scale-95">
+                  {/* <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-bold text-lg shadow-lg shadow-blue-200 transition-all hover:-translate-y-1 active:scale-95">
                     Book a Call Now
-                  </button>
-                  <button className="border-2 border-gray-200 hover:border-blue-600 hover:text-blue-600 text-gray-700 px-8 py-4 rounded-2xl font-bold text-lg transition-all">
+                  </button> */}
+                  <button
+                    onClick={() => {
+                      router.push("/courseLists");
+                    }}
+                    className="border-2 border-gray-200 hover:border-blue-600 hover:text-blue-600 text-gray-700 px-8 py-4 rounded-2xl font-bold text-lg transition-all"
+                  >
                     View All Services
                   </button>
                 </div>
@@ -712,7 +717,7 @@ export default function Home() {
                 </p>
 
                 <a
-                  href="https://wa.me/your-number"
+                  href="https://wa.me/919345108970?text=Hi%20I%20am%20interested%20in%20studying%20abroad"
                   target="_blank"
                   className="group flex items-center gap-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-10 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-green-200"
                 >

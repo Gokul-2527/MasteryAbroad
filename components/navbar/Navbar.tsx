@@ -249,7 +249,7 @@ export default function Navbar() {
               </Link>
               <button className="group relative overflow-hidden bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
                 <span className="relative z-10 flex items-center gap-2">
-                  Apply Now
+                  Contact Now
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
                 <div className="absolute inset-0 bg-linear-to-r from-blue-700 to-cyan-700 opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -360,7 +360,7 @@ export default function Navbar() {
                   Sign In */}
                 </Link>
                 <button className="w-full bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
-                  Apply Now
+                  Contact Now
                 </button>
               </div>
             </div>
