@@ -15,7 +15,7 @@ import {
 import { FaFacebook } from "react-icons/fa";
 import { BsInstagram, BsTwitter } from "react-icons/bs";
 import { LiaLinkedin } from "react-icons/lia";
-
+import emailjs from "emailjs-com";
 export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: "",
@@ -30,7 +30,7 @@ export default function ContactPage() {
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
+    >,
   ) => {
     setFormData({
       ...formData,
@@ -40,11 +40,37 @@ export default function ContactPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission here
-    console.log("Form submitted:", formData);
-    setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 3000);
-    setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
+
+    emailjs
+      .send(
+        "service_n85a26r",
+        "template_74ozj4c",
+        {
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          subject: formData.subject,
+          message: formData.message,
+        },
+        "HQn9xmQ5mqq6yhzQt",
+      )
+      .then(
+        (result) => {
+          console.log(result.text);
+          setIsSubmitted(true);
+          setTimeout(() => setIsSubmitted(false), 3000);
+          setFormData({
+            name: "",
+            email: "",
+            phone: "",
+            subject: "",
+            message: "",
+          });
+        },
+        (error) => {
+          console.log(error.text);
+        },
+      );
   };
 
   const contactInfo = [
@@ -270,13 +296,15 @@ export default function ContactPage() {
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all outline-none"
                     >
                       <option value="">Select a subject</option>
-                      <option value="general">General Inquiry</option>
-                      <option value="admissions">Admissions Guidance</option>
-                      <option value="visa">Visa Assistance</option>
-                      <option value="scholarship">
+                      <option value="General Inquiry">General Inquiry</option>
+                      <option value="Admissions Guidance">
+                        Admissions Guidance
+                      </option>
+                      <option value="Visa Assistance">Visa Assistance</option>
+                      <option value="Scholarship Information">
                         Scholarship Information
                       </option>
-                      <option value="other">Other</option>
+                      <option value="Other">Other</option>
                     </select>
                   </div>
                 </div>

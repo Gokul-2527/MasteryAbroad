@@ -10,6 +10,7 @@ import {
   MessageSquare,
   PenTool,
 } from "lucide-react"; // Optional: lucide-react for icons
+import emailjs from "emailjs-com";
 
 type FormData = {
   name: string;
@@ -37,20 +38,47 @@ export default function ContactForm({
     subject: "",
     message: "",
   });
+  const [isSubmitted, setIsSubmitted] = useState(false);
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form Data:", formData);
-    // Add logic here
-    alert("Message sent successfully!");
-    setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
-    onClose();
+
+    emailjs
+      .send(
+        "service_n85a26r",
+        "template_74ozj4c",
+        {
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          subject: formData.subject,
+          message: formData.message,
+        },
+        "HQn9xmQ5mqq6yhzQt",
+      )
+      .then(
+        (result) => {
+          console.log(result.text);
+          setIsSubmitted(true);
+          setTimeout(() => setIsSubmitted(false), 3000);
+          setFormData({
+            name: "",
+            email: "",
+            phone: "",
+            subject: "",
+            message: "",
+          });
+        },
+        (error) => {
+          console.log(error.text);
+        },
+      );
   };
 
   if (!open) return null;
