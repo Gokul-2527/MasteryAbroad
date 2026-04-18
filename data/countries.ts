@@ -11,7 +11,7 @@ export const countriesData = {
     flag: "/flags/Australia-Flag.png", desc: "Top universities, vibrant cities & strong post-study work options.",
     hero: {
       image:
-        "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?q=80&w=2000",
+        "/countries/Australia.jpg",
       subtitle:
         "Discover world-class education, vibrant multicultural cities, and a future full of global opportunities.",
     },
@@ -29,7 +29,7 @@ export const countriesData = {
     intro: {
       text: "Australia stands as the third most popular destination for international students globally, following the United States and the United Kingdom.",
       highlight: "especially from India",
-      image: "https://wallpapercave.com/wp/wp12301318.jpg",
+      image: "/countrySideImg/Australia.jpg",
     },
 
     tags: [
@@ -45,22 +45,22 @@ export const countriesData = {
       {
         name: "University of Melbourne",
         rank: "QS #14 (Global)",
-        img: "https://static.sliit.lk/wp-content/uploads/2024/10/28052224/University-of-Melbourne.jpg",
+        img: "/institutions/australia/university-of-melbourne.jpg",
       },
       {
         name: "University of Sydney",
         rank: "QS #19 (Global)",
-        img: "https://images.unsplash.com/photo-1631434997220-faaed74da01e?fm=jpg&q=60&w=3000&auto=format&fit=crop",
+        img: "/institutions/australia/university-of-sydney.avif",
       },
       {
         name: "Australian National University (ANU)",
         rank: "QS #34 (Global)",
-        img: "https://www.uvic.ca/international-experiences/_assets/images/content-main/australian-national-university-720x405.jpg",
+        img: "/institutions/australia/australian-national-university.jpg",
       },
       {
         name: "University of Queensland",
         rank: "QS #43 (Global)",
-        img: "https://c8.alamy.com/comp/2C1WDRH/university-of-queensland-educational-institution-in-brisbane-australia-2C1WDRH.jpg",
+        img: "/institutions/australia/university-of-queensland.jpg",
       },
     ],
 
@@ -99,28 +99,28 @@ export const countriesData = {
         name: "University of Melbourne",
         location: "Parkville, Victoria",
         desc: "Ranked among the top universities globally, known for excellence in research, medicine, and business education.",
-        img: "https://static.sliit.lk/wp-content/uploads/2024/10/28052224/University-of-Melbourne.jpg",
+        img: "/institutions/australia/university-of-melbourne.jpg",
         tag: "Rank #1",
       },
       {
         name: "University of Sydney",
         location: "Sydney, NSW",
         desc: "Australia’s first university, offering world-class education, strong global reputation, and vibrant campus life.",
-        img: "https://images.unsplash.com/photo-1631434997220-faaed74da01e?fm=jpg&q=60&w=3000&auto=format&fit=crop",
+        img: "/institutions/australia/university-of-sydney.avif",
         tag: "Top 20 Global",
       },
       {
-        name: "Australian National University",
+        name: "Australian National University (ANU)",
         location: "Canberra, ACT",
         desc: "A leading research university known for politics, international relations, and scientific innovation.",
-        img: "https://www.uvic.ca/international-experiences/_assets/images/content-main/australian-national-university-720x405.jpg",
+        img: "/institutions/australia/australian-national-university.jpg",
         tag: "Top Research",
       },
       {
         name: "University of Queensland",
         location: "Brisbane, Queensland",
         desc: "Globally recognized for research in science, technology, and environmental studies.",
-        img: "https://c8.alamy.com/comp/2C1WDRH/university-of-queensland-educational-institution-in-brisbane-australia-2C1WDRH.jpg",
+        img: "/institutions/australia/university-of-queensland.jpg",
         tag: "Research Hub",
       },
 
@@ -128,7 +128,7 @@ export const countriesData = {
         name: "University of New South Wales (UNSW Sydney)",
         location: "Sydney, NSW",
         desc: "A leader in engineering, business, and technology with strong ties to industry and innovation.",
-        img: "https://images.shiksha.com/mediadata/images/1534232683phphBWBji.jpeg",
+        img: "/institutions/australia/UNSW.jpeg",
         tag: "Innovation Leader",
       },
     ],
@@ -147,8 +147,9 @@ export const countriesData = {
     desc: "PR opportunities & top-tier tech hubs.",      path: "/countries/canada",
 
     hero: {
-      image: "https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg",
-      subtitle:
+      image:
+      "/countries/canada.jpg",
+            subtitle:
         "Study in one of the safest and most student-friendly countries with globally recognized education.",
     },
 
@@ -165,7 +166,7 @@ export const countriesData = {
     intro: {
       text: "Canada is renowned for its high-quality education, welcoming environment, and strong focus on research and innovation. With one of the highest standards of living in the world, it’s a safe and multicultural destination for students from across the globe.",
       highlight: "top choice for Indian students",
-      image: "https://images.unsplash.com/photo-1559344404-d3d24a7480e4?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FuYWRhJTIwd2FsbHBhcGVyfGVufDB8fDB8fHww",
+      image: "/countrySideImg/canada.avif",
     },
 
     tags: [
@@ -181,22 +182,22 @@ export const countriesData = {
       {
         name: "University of Toronto",
         rank: "QS #21 (Global)",
-        img: "https://leapassets.s3.ap-south-1.amazonaws.com/University_Of_Toronto_fcf9bb425b.jpg",
+        img: "/institutions/canada/University-of-Toronto.avif",
       },
       {
         name: "McGill University",
         rank: "QS #30 (Global)",
-        img: "https://cdn.sanity.io/images/7i1ps9pf/production/ee4ad90a8c908cf1ce6daab81975ab4b814909b9-7512x5008.jpg",
+        img: "/institutions/canada/McGill-University.jpg",
       },
       {
         name: "University of British Columbia",
         rank: "QS #34 (Global)",
-        img: "https://www.scholarshipregion.com/wp-content/uploads/2025/09/University-of-British-Columbia-Scholarships.jpg",
+        img: "/institutions/canada/canada-3.jpg",
       },
       {
         name: "University of Alberta",
         rank: "Top 110 Global",
-        img: "https://images.shiksha.com/mediadata/images/1533646004phpFUNLK4.jpeg",
+        img: "/institutions/canada/canada-4.jpeg",
       },
     ],
 
@@ -235,56 +236,56 @@ export const countriesData = {
         name: "University of Toronto",
         location: "Toronto, Ontario",
         desc: "Canada’s top-ranked university, known for research excellence, innovation, and global reputation.",
-        img: "https://leapassets.s3.ap-south-1.amazonaws.com/University_Of_Toronto_fcf9bb425b.jpg",
+        img: "/institutions/canada/University-of-Toronto.avif",
         tag: "Top Rank",
       },
       {
         name: "McGill University",
         location: "Montreal, Quebec",
         desc: "One of Canada’s oldest institutions, globally respected for medicine, law, and science programs.",
-        img: "https://cdn.sanity.io/images/7i1ps9pf/production/ee4ad90a8c908cf1ce6daab81975ab4b814909b9-7512x5008.jpg",
+        img: "/institutions/canada/McGill-University.jpg",
         tag: "Historic",
       },
       {
         name: "University of British Columbia",
         location: "Vancouver, BC",
         desc: "A leading research university with a stunning campus and strong global rankings.",
-        img: "https://www.scholarshipregion.com/wp-content/uploads/2025/09/University-of-British-Columbia-Scholarships.jpg",
+        img: "/institutions/canada/canada-5.webp",
         tag: "Top Research",
       },
       {
         name: "University of Alberta",
         location: "Edmonton, Alberta",
         desc: "Highly ranked for engineering, business, and health sciences.",
-        img: "https://images.shiksha.com/mediadata/images/1533646004phpFUNLK4.jpeg",
+        img: "/institutions/canada/canada-4.jpeg",
         tag: "Research Hub",
       },
       {
         name: "University of Waterloo",
         location: "Waterloo, Ontario",
         desc: "Famous for co-op programs and strong industry connections in tech and engineering.",
-        img: "https://image.cdn.uscholars.in/media/institutions_banner/University_of_Waterloo.png",
+        img: "/institutions/canada/canada-6.png",
         tag: "Innovation",
       },
       {
         name: "Western University",
         location: "London, Ontario",
         desc: "Known for business, law, and strong student experience.",
-        img: "https://www.igniteastar.com/wp-content/uploads/2023/09/cover-Western-University-1.jpg",
+        img: "/institutions/canada/canada-7.jpg",
         tag: "Student Life",
       },
       {
         name: "Queen’s University",
         location: "Kingston, Ontario",
         desc: "Prestigious university with strong alumni network and leadership programs.",
-        img: "https://media.istockphoto.com/id/815401398/photo/queens-university-theological-hall-building.jpg?s=612x612&w=0&k=20&c=YifLnmxHtPi5i_NDk3fe6cxWD_xjXVxyXtAnwWx4ekw=",
+        img: "/institutions/canada/canada-8.jpg",
         tag: "Prestige",
       },
       {
         name: "Simon Fraser University",
         location: "Burnaby, BC",
         desc: "Recognized for research, innovation, and interdisciplinary programs.",
-        img: "https://images.pexels.com/photos/22039139/pexels-photo-22039139.jpeg?cs=srgb&dl=pexels-rednguyen-22039139.jpg&fm=jpg",
+        img: "/institutions/canada/canada-9.jpg",
         tag: "Global Impact",
       },
     ],
@@ -304,8 +305,8 @@ export const countriesData = {
     ],      path: "/countries/uk",
 
     hero: {
-      image:
-        "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=2000",
+      image: "/countries/UK-1.avif",
+
       subtitle:
         "Experience world-class education in the UK, home to historic universities and globally respected degrees.",
     },
@@ -323,8 +324,7 @@ export const countriesData = {
     intro: {
       text: "The UK is a global leader in higher education, home to some of the oldest and most prestigious universities in the world. It offers rich cultural experiences and strong employment prospects after graduation.",
       highlight: "highly preferred by international students",
-      image:
-        "https://plus.unsplash.com/premium_photo-1661962726504-fa8f464a1bb8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dW5pdGVkJTIwa2luZ2RvbXxlbnwwfHwwfHx8MA%3D%3D",
+      image: "/countrySideImg/UK.avif",
     },
 
     tags: [
@@ -339,22 +339,22 @@ export const countriesData = {
       {
         name: "University of Oxford",
         rank: "QS #3 (Global)",
-        img: "https://www.russellgroup.ac.uk/sites/default/files/styles/large/public/2025-01/OUImages_102125_HighRes.jpg?h=9ddd530e&itok=HV0kzCIl",
+        img: "/institutions/uk/uk-1.jpg",
       },
       {
         name: "University of Cambridge",
         rank: "QS #2 (Global)",
-        img: "https://t4.ftcdn.net/jpg/00/75/03/15/360_F_75031531_XOfHYcLwRyAAUdfY8xCwgDs9rvVLa2wx.jpg",
+        img: "/institutions/uk/uk-2.jpg",
       },
       {
         name: "Imperial College London",
         rank: "QS #6 (Global)",
-        img: "https://media.studentcrowd.net/w1200/index-data/20240110143013-campus-hammersmith-1-tojpeg-1417716218508-x4.jpg",
+        img: "/institutions/uk/uk-3.webp",
       },
       {
         name: "London School of Economics (LSE)",
         rank: "Top 50 Global",
-        img: "https://c8.alamy.com/comp/E739TJ/london-england-uk-london-school-of-economics-and-political-science-E739TJ.jpg",
+        img: "/institutions/uk/uk-4.jpg",
       },
     ],
 
@@ -393,56 +393,56 @@ export const countriesData = {
         name: "University of Oxford",
         location: "Oxford, England",
         desc: "One of the oldest and most prestigious universities in the world, known for academic excellence and global influence.",
-        img: "https://www.russellgroup.ac.uk/sites/default/files/styles/large/public/2025-01/OUImages_102125_HighRes.jpg?h=9ddd530e&itok=HV0kzCIl",
+        img: "/institutions/uk/uk-1.jpg",
         tag: "Top Rank",
       },
       {
         name: "University of Cambridge",
         location: "Cambridge, England",
         desc: "Renowned for research and innovation, producing world leaders and Nobel laureates.",
-        img: "https://t4.ftcdn.net/jpg/00/75/03/15/360_F_75031531_XOfHYcLwRyAAUdfY8xCwgDs9rvVLa2wx.jpg",
+        img: "/institutions/uk/uk-2.jpg",
         tag: "Prestige",
       },
       {
         name: "Imperial College London",
         location: "London, England",
         desc: "Specializes in science, engineering, medicine, and business with strong global rankings.",
-        img: "https://media.studentcrowd.net/w1200/index-data/20240110143013-campus-hammersmith-1-tojpeg-1417716218508-x4.jpg",
+        img: "/institutions/uk/uk-3.webp",
         tag: "STEM Leader",
       },
       {
         name: "London School of Economics",
         location: "London, England",
         desc: "Globally recognized for economics, politics, and social sciences.",
-        img: "https://c8.alamy.com/comp/E739TJ/london-england-uk-london-school-of-economics-and-political-science-E739TJ.jpg",
+        img: "/institutions/uk/uk-4.jpg",
         tag: "Top Economics",
       },
       {
         name: "University College London (UCL)",
         location: "London, England",
         desc: "Leading multidisciplinary university known for research and innovation.",
-        img: "https://www.russellgroup.ac.uk/sites/default/files/2025-01/UCLs%20Summer%20Celebration-153%20%281%29.jpg",
+        img: "/institutions/uk/uk-5.jpg",
         tag: "Top 10 Global",
       },
       {
         name: "University of Edinburgh",
         location: "Edinburgh, Scotland",
         desc: "One of the UK’s top universities with strong programs in humanities and sciences.",
-        img: "https://images.squarespace-cdn.com/content/v1/65687b5596a03056ac625e77/e98cc0d5-f6b1-4c4d-972f-b6c816ab90a0/old-college-university-of-edinburgh.jpg",
+        img: "/institutions/uk/uk-6.webp",
         tag: "Historic",
       },
       {
         name: "King’s College London",
         location: "London, England",
         desc: "Famous for law, medicine, and international affairs programs.",
-        img: "https://britishside-edu.com/wp-content/uploads/2022/02/kcl-londra4-1-scaled.jpg",
+        img: "/institutions/uk/uk-7.jpg",
         tag: "Top Medical",
       },
       {
         name: "University of Manchester",
         location: "Manchester, England",
         desc: "Known for research, innovation, and strong industry connections.",
-        img: "https://assets.manchester.ac.uk/corporate/images/content/the-university-of-manchester-600x600.jpg",
+        img: "/institutions/uk/uk-8.jpg",
         tag: "Innovation",
       },
     ],
@@ -462,8 +462,8 @@ export const countriesData = {
       "Focus on holistic development and flexible curriculum.",
     ],
     hero: {
-      image: "https://leapscholar.com/blog/wp-content/uploads/2022/04/shutterstock_57571180-min.jpg",
-      subtitle:
+      image:
+      "/countries/USA-1.webp",      subtitle:
         "Study in the world’s leading education destination with unmatched academic and career opportunities.",
     },
 
@@ -480,7 +480,7 @@ export const countriesData = {
     intro: {
       text: "The United States is one of the most popular study destinations in the world, attracting over a million international students each year. Known for its academic excellence, innovative teaching methods, and cultural diversity, the USA offers endless opportunities for personal growth, research, and career advancement.",
       highlight: "top destination worldwide",
-      image: "https://www.usnews.com/object/image/0000016f-8c62-d408-a9ef-9ffe94a60000/200115bcusaprofile-editorial.usa.profile.jpg?update-time=1578608368142&size=superhero-large",
+      image: "/countrySideImg/usa.jpg",
     },
 
     tags: [
@@ -496,22 +496,22 @@ export const countriesData = {
       {
         name: "Harvard University",
         rank: "QS #4 (Global)",
-        img: "https://www.harvard.edu/wp-content/uploads/2023/11/110823_Features_KS_713-scaled.jpg",
+        img: "/institutions/usa/usa-1.webp",
       },
       {
         name: "MIT",
         rank: "QS #1 (Global)",
-        img: "https://www.mit.edu/files/images/202505/MIT-This-is-MIT-SLsub_0_0.jpg",
+        img: "/institutions/usa/usa-2.jpg",
       },
       {
         name: "Stanford University",
         rank: "QS #5 (Global)",
-        img: "https://cdn.britannica.com/25/121725-050-8BF363EC/Hoover-Tower-Stanford-University-California.jpg",
+        img: "/institutions/usa/usa-3.webp",
       },
       {
         name: "University of California, Berkeley",
         rank: "Top 10 Global",
-        img: "https://upload.wikimedia.org/wikipedia/commons/2/24/Berkeley_glade_afternoon.jpg",
+        img: "/institutions/usa/usa-4.jpg",
       },
     ],
 
@@ -549,56 +549,56 @@ export const countriesData = {
         name: "Harvard University",
         location: "Cambridge, Massachusetts",
         desc: "World-renowned for leadership, law, and business education.",
-        img: "https://www.harvard.edu/wp-content/uploads/2023/11/110823_Features_KS_713-scaled.jpg",
+        img: "/institutions/usa/usa-1.webp",
         tag: "Top Rank",
       },
       {
         name: "MIT",
         location: "Cambridge, Massachusetts",
         desc: "Global leader in technology, AI, and innovation.",
-        img: "https://www.mit.edu/files/images/202505/MIT-This-is-MIT-SLsub_0_0.jpg",
+        img: "/institutions/usa/usa-2.jpg",
         tag: "Innovation",
       },
       {
         name: "Stanford University",
         location: "California",
         desc: "Top university with strong ties to Silicon Valley.",
-        img: "https://cdn.britannica.com/25/121725-050-8BF363EC/Hoover-Tower-Stanford-University-California.jpg",
+        img: "/institutions/usa/usa-3.webp",
         tag: "Tech Hub",
       },
       {
         name: "University of California, Berkeley",
         location: "California",
         desc: "Known for research, activism, and engineering.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/2/24/Berkeley_glade_afternoon.jpg",
+        img: "/institutions/usa/usa-4.jpg",
         tag: "Research",
       },
       {
         name: "Columbia University",
         location: "New York",
         desc: "Prestigious Ivy League in the heart of NYC.",
-        img: "https://static01.nyt.com/images/2023/06/06/multimedia/06NAT-COLUMBIA-01-fcgj/06NAT-COLUMBIA-01-fcgj-articleLarge.jpg?quality=75&auto=webp&disable=upscale",
+        img: "/institutions/usa/usa-5.webp",
         tag: "Ivy League",
       },
       {
         name: "University of Chicago",
         location: "Chicago",
         desc: "Famous for economics and business programs.",
-        img: "https://images.mnstatic.com/b8/4e/b84e62fef41c0e0becbd7cdca832dfc7.jpg?quality=75&format=png&fit=crop&width=980&height=880&aspect_ratio=980%3A880",
+        img: "/institutions/usa/usa-6.png",
         tag: "Economics",
       },
       {
         name: "UCLA",
         location: "Los Angeles",
         desc: "Top public university with vibrant campus life.",
-        img: "https://www.usnews.com/dims4/USNEWS/3b746ee/17177859217/resize/800x540%3E/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fa5%2Fc739f4b5f9b9473ecf5578abf290bc%2Fcollege-photo_5632.jpg",
+        img: "/institutions/usa/usa-7.jpg",
         tag: "Student Life",
       },
       {
         name: "NYU",
         location: "New York",
         desc: "Known for business, arts, and global exposure.",
-        img: "https://c8.alamy.com/comp/H8Y6AM/new-york-usa-16th-november-2016-new-york-united-states-16th-nov-2016-H8Y6AM.jpg",
+        img: "/institutions/usa/usa-8.jpg",
         tag: "Global",
       },
     ],
@@ -618,8 +618,8 @@ export const countriesData = {
       "Rich cultural experience in the heart of Europe.",
     ],
     hero: {
-      image: "https://img.freepik.com/free-photo/cityscape-frankfurt-covered-modern-buildings-sunset-germany_181624-12287.jpg?semt=ais_hybrid&w=740&q=80",
-      subtitle:
+      image:
+      "/countries/Germany.jpeg",      subtitle:
         "Study in Germany with world-class education, low tuition fees, and strong career opportunities in Europe.",
     },
 
@@ -636,7 +636,7 @@ export const countriesData = {
     intro: {
       text: "Germany is one of the most affordable study destinations with strong engineering, technology, and research programs.",
       highlight: "low or no tuition fees",
-      image: "https://images.unsplash.com/photo-1618259278412-2819cbdea4dc?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2VybWFueXxlbnwwfHwwfHx8MA%3D%3D",
+      image: "/countrySideImg/germany.avif",
     },
 
     tags: [
@@ -652,22 +652,22 @@ export const countriesData = {
       {
         name: "Technical University of Munich",
         rank: "Top 50 Global",
-        img: "https://images.shiksha.com/mediadata/images/1533559592phpsYF8Oy.jpeg",
+        img: "/institutions/germany/germany-1.jpg",
       },
       {
         name: "LMU Munich",
         rank: "Top 60 Global",
-        img: "https://cms-cdn.lmu.de/media/04-som/fakultaetswebsite-som/gebaeude/som_front_1_1_format_l.jpg",
+        img: "/institutions/germany/germany-2.jpg",
       },
       {
         name: "Heidelberg University",
         rank: "Top 70 Global",
-        img: "https://cdn.britannica.com/53/99653-050-FBD40F73/Heidelberg-Castle-foreground-Old-Bridge-Ger.jpg",
+        img: "/institutions/germany/germany-3.webp",
       },
       {
         name: "RWTH Aachen",
         rank: "Top Engineering",
-        img: "https://api.mygermanuniversity.com/images/university_images/9fc3d7152ba9336a670e36d0ed79bc43_HrilymZbJEgx1641188294.png",
+        img: "/institutions/germany/germany-4.webp",
       },
     ],
 
@@ -701,28 +701,28 @@ export const countriesData = {
         name: "TU Munich",
         location: "Munich",
         desc: "Top German university for engineering and innovation.",
-        img: "https://images.shiksha.com/mediadata/images/1533559592phpsYF8Oy.jpeg",
+        img: "/institutions/germany/germany-1.jpg",
         tag: "Top Rank",
       },
       {
         name: "LMU Munich",
         location: "Munich",
         desc: "Leading research university with global reputation.",
-        img: "https://cms-cdn.lmu.de/media/04-som/fakultaetswebsite-som/gebaeude/som_front_1_1_format_l.jpg",
+        img: "/institutions/germany/germany-2.jpg",
         tag: "Research",
       },
       {
         name: "Heidelberg University",
         location: "Heidelberg",
         desc: "Germany’s oldest university with strong academic history.",
-        img: "https://cdn.britannica.com/53/99653-050-FBD40F73/Heidelberg-Castle-foreground-Old-Bridge-Ger.jpg",
+        img: "/institutions/germany/germany-3.webp",
         tag: "Historic",
       },
       {
         name: "RWTH Aachen",
         location: "Aachen",
         desc: "Top engineering university in Europe.",
-        img: "https://api.mygermanuniversity.com/images/university_images/9fc3d7152ba9336a670e36d0ed79bc43_HrilymZbJEgx1641188294.png",
+        img: "/institutions/germany/germany-4.webp",
         tag: "Engineering",
       },
     ],
@@ -743,8 +743,7 @@ export const countriesData = {
     ],
     hero: {
       image:
-        "https://www.tripsavvy.com/thmb/rm6kQ3GQvETDCBGCwac8yCU8Spc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/CorkCity-5b8800b8c9e77c007b1e3eb7.jpg",
-      subtitle:
+      "/countries/Ireland-1.jpg",  subtitle:
         "Study in Ireland, a fast-growing education hub in Europe known for innovation, technology, and global career opportunities.",
     },
 
@@ -761,8 +760,7 @@ export const countriesData = {
     intro: {
       text: "Ireland is one of Europe’s fastest-growing study destinations, offering high-quality education, strong industry links, and excellent post-study work opportunities.",
       highlight: "gateway to Europe",
-      image:
-        "https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aXJlbGFuZHxlbnwwfHwwfHx8MA%3D%3D",
+      image: "/countrySideImg/ireland.avif",
     },
 
     tags: [
@@ -778,22 +776,22 @@ export const countriesData = {
       {
         name: "Trinity College Dublin",
         rank: "QS #81 (Global)",
-        img: "https://t3.ftcdn.net/jpg/00/78/15/76/360_F_78157636_dzzfbGLMI9rXSVxhD4EUrdJTfCEha1M3.jpg",
+        img: "/institutions/ireland/ireland-1.jpg",
       },
       {
         name: "University College Dublin",
         rank: "QS Top 200",
-        img: "https://cdn.britannica.com/16/103016-050-EF523DCF/University-of-Dublin-Ireland.jpg",
+        img: "/institutions/ireland/ireland-2.webp",
       },
       {
         name: "University of Galway",
         rank: "Top 300 Global",
-        img: "https://www.universityofgalway.ie/media/nuigalwayie/content/images/aboutus/newsandevents/The-Quadrangle-at-National-University-of-Ireland-Galway.jpg",
+        img: "/institutions/ireland/ireland-3.jpg",
       },
       {
         name: "Dublin City University (DCU)",
         rank: "Top 400 Global",
-        img: "https://thepienews.b-cdn.net/wp-content/uploads/2025/10/1.Main-Entrance-Glasnevin-showing-Polaris-16th-July-2025_18--scaled.jpg",
+        img: "/institutions/ireland/ireland-4.jpg",
       },
     ],
 
@@ -832,56 +830,56 @@ export const countriesData = {
         name: "Trinity College Dublin",
         location: "Dublin",
         desc: "Ireland’s top-ranked university, known for academic excellence and historic campus.",
-        img: "https://t3.ftcdn.net/jpg/00/78/15/76/360_F_78157636_dzzfbGLMI9rXSVxhD4EUrdJTfCEha1M3.jpg",
+        img: "/institutions/ireland/ireland-1.jpg",
         tag: "Top Rank",
       },
       {
         name: "University College Dublin",
         location: "Dublin",
         desc: "A leading research university with strong global industry connections.",
-        img: "https://www.ucd.ie/t4media/history-2Roebuck%20Castle.JPG",
+        img: "/institutions/ireland/ireland-2.webp",
         tag: "Research Hub",
       },
       {
         name: "University of Galway",
         location: "Galway",
         desc: "Known for research excellence and vibrant student life.",
-        img: "https://www.universityofgalway.ie/media/nuigalwayie/content/images/aboutus/newsandevents/The-Quadrangle-at-National-University-of-Ireland-Galway.jpg",
+        img: "/institutions/ireland/ireland-3.jpg",
         tag: "Student Life",
       },
       {
         name: "Dublin City University (DCU)",
         location: "Dublin",
         desc: "Innovation-focused university with strong employability outcomes.",
-        img: "https://thepienews.b-cdn.net/wp-content/uploads/2025/10/1.Main-Entrance-Glasnevin-showing-Polaris-16th-July-2025_18--scaled.jpg",
+        img: "/institutions/ireland/ireland-4.jpg",
         tag: "Innovation",
       },
       {
         name: "University College Cork",
         location: "Cork",
         desc: "Top Irish university with strong programs in medicine and science.",
-        img: "https://images.shiksha.com/mediadata/images/1644382168phpdYUqY3.jpeg",
+        img: "/institutions/ireland/ireland-5.jpeg",
         tag: "Top Medical",
       },
       {
         name: "Maynooth University",
         location: "Maynooth",
         desc: "Fast-growing university known for research and student support.",
-        img: "https://blog.educationinireland.com/wp-content/uploads/2020/05/Matthew-Alborough-pic-2.jpg",
+        img: "/institutions/ireland/ireland-6.jpg",
         tag: "Growing",
       },
       {
         name: "Technological University Dublin",
         location: "Dublin",
         desc: "Modern university with strong industry-focused programs.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/07/Technological_University_Dublin.jpg",
+        img: "/institutions/ireland/ireland-7.jpg",
         tag: "Industry Focus",
       },
       {
         name: "University of Limerick",
         location: "Limerick",
         desc: "Known for co-op education and strong graduate employability.",
-        img: "https://images.shiksha.com/mediadata/images/1535457467php0UInsN.jpeg",
+        img: "/institutions/ireland/ireland-8.jpeg",
         tag: "Employability",
       },
     ],
@@ -901,8 +899,7 @@ export const countriesData = {
     path: "/countries/usa",
     hero: {
       image:
-        "https://t4.ftcdn.net/jpg/02/09/82/45/360_F_209824591_K05Tob490TmBlTekkPlNrxh1Hy7IKMTU.jpg",
-      subtitle:
+      "/countries/Singapore-1.avif", subtitle:
         "Study in Asia’s global education hub with world-class universities and strong career opportunities.",
     },
 
@@ -919,8 +916,8 @@ export const countriesData = {
     intro: {
       text: "Singapore is a leading education hub in Asia, known for its modern infrastructure, safety, and world-class universities. ",
       highlight: "gateway to Asia",
-      image:
-        "https://m.media-amazon.com/images/I/91UCPq5DSbL._AC_UF1000,1000_QL80_.jpg",
+      image: "/countrySideImg/Singapore.jpg",
+
     },
 
     tags: [
@@ -935,12 +932,12 @@ export const countriesData = {
       {
         name: "National University of Singapore",
         rank: "QS #8 (Global)",
-        img: "https://amgenscholars.com/wp-content/uploads/2018/09/photo-nus.jpg",
+        img: "/institutions/singapore/singapore-1.jpg",
       },
       {
         name: "Nanyang Technological University",
         rank: "QS #15 (Global)",
-        img: "https://images.squarespace-cdn.com/content/v1/58ac54992e69cfa96ffb2fee/1572428235035-EOFHCZHM7FZ7B5FO746U/NTU+Learning+Hub+Hive+17%2C+image+by+Andrew+Campbell+Nelson.jpg",
+        img: "/institutions/singapore/singapore-2.webp",
       },
     ],
 
@@ -969,14 +966,14 @@ export const countriesData = {
         name: "National University of Singapore",
         location: "Singapore",
         desc: "Asia’s top university with global reputation.",
-        img: "https://amgenscholars.com/wp-content/uploads/2018/09/photo-nus.jpg",
+        img: "/institutions/singapore/singapore-3.jpeg",
         tag: "Top Rank",
       },
       {
         name: "Nanyang Technological University",
         location: "Singapore",
         desc: "Leading in engineering and technology.",
-        img: "https://media.istockphoto.com/id/1137362775/photo/the-hive-called-dim-sum-baskets-building-at-nanyang-technological-university-the-building-was.jpg?s=612x612&w=0&k=20&c=C-z1VkhxjgKNy8wEHQ7sCgwId6hxueLhflSj2xvkG4U=",
+        img: "/institutions/singapore/singapore-4.jpg",
         tag: "Tech Leader",
       },
     ],
@@ -997,8 +994,7 @@ export const countriesData = {
     ],
     hero: {
       image:
-        "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=2000&auto=format&fit=crop",
-      subtitle:
+      "/countries/Malaysia-1.avif",  subtitle:
         "Affordable education with international standards in a multicultural environment.",
     },
 
@@ -1015,8 +1011,7 @@ export const countriesData = {
     intro: {
       text: "Malaysia is an affordable and culturally rich destination, with internationally recognized universities and strong English-taught programs.",
       highlight: "budget-friendly destination",
-      image:
-        "https://travelandsqueak.com/wp-content/uploads/2020/03/kuala-lumpur-1283140_1280-768x512.jpg",
+      image: "/countrySideImg/Malaysia.webp",
     },
 
     tags: [
@@ -1031,16 +1026,16 @@ export const countriesData = {
       {
         name: "University of Malaya",
         rank: "Top 70 Global",
-        img: "https://theacademicinsights.com/wp-content/uploads/2020/07/imej_5ccfe917a8b765ccfef83b7420.jpg",
+        img: "/institutions/malaysia/malaysia-1.webp",
       },
       {
         name: "Universiti Kebangsaan Malaysia (UKM)",
-        img: "https://www.ukm.my/studyukm/wp-content/uploads/2022/10/DSC_0033-copy-768x510.jpg",
+        img: "/institutions/malaysia/malaysia-2.jpg",
         rank: "Top Rank",
       },
       {
         name: "Universiti Sains Malaysia (USM)",
-        img: "https://storage.unitedwebnetwork.com/files/360/7ae766650609521ecf361332ecbbf1e1.jpg",
+        img: "/institutions/malaysia/malaysia-3.jpg",
         rank: "Top Rank",
       },
     ],
@@ -1069,21 +1064,21 @@ export const countriesData = {
         name: "University of Malaya",
         location: "Kuala Lumpur",
         desc: " Highly regarded in Asia, ranking 3rd in South-eastern Asia according to QS regional rankings, and is recognized for its strong research and teaching.",
-        img: "https://en.apu.ac.jp/abroad/university/id36/abroad_uni_id36_tmb.jpg",
+        img: "/institutions/malaysia/malaysia-4.jpg",
         tag: "Top Rank",
       },
       {
         name: "Universiti Kebangsaan Malaysia (UKM)",
         location: "Bandar Baru Bangi",
         desc: "Universiti Kebangsaan Malaysia (UKM) is a top-ranked, globally recognized public research university, placing #126 in the QS World University Rankings 2026 and within the top 350 (301–350) in the THE World University Rankings 2026.",
-        img: "https://static.dezeen.com/uploads/2023/02/architecture-projects-universiti-kebangsaan-malaysia-dezeen-showroom_dezeen_2364_col_0.jpg",
+        img: "/institutions/malaysia/malaysia-5.jpg",
         tag: "Top Rank",
       },
       {
         name: "Universiti Sains Malaysia (USM)",
         location: "Pulau Pinang",
         desc: "Recognized for high-impact research, USM is designated as a premier APEX university in Malaysia and performs strongly in pharmaceutical sciences, engineering, and sustainability.",
-        img: "https://rmgoe.org/universities/Abroad/images/1756794691_68b68f43235e3.webp",
+        img: "/institutions/malaysia/malaysia-6.webp",
         tag: "Top Rank",
       },
     ],
@@ -1103,8 +1098,7 @@ export const countriesData = {
     path: "/countries/germany",
     hero: {
       image:
-        "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2000&auto=format&fit=crop",
-      subtitle:
+      "/countries/UAE.avif", subtitle:
         "Study in a global business hub with modern campuses and strong career opportunities.",
     },
 
@@ -1121,7 +1115,7 @@ export const countriesData = {
     intro: {
       text: "Dubai has emerged as a leading global education hub, offering world-class universities, modern infrastructure, and a vibrant international student community. With its strategic location, safe environment, and strong career opportunities, Dubai attracts students from across the globe.",
       highlight: "global business center",
-      image: "https://globxinternational.com/assets/images/dubai.jpg",
+      image: "/countrySideImg/dubai.jpg",
     },
 
     tags: ["Business", "Hospitality", "Engineering", "Finance"],
@@ -1130,22 +1124,21 @@ export const countriesData = {
       {
         name: "University of Dubai",
         rank: "Top UAE",
-        img: "https://images.shiksha.com/mediadata/images/1744001320phpQcxueZ_g.jpg",
+        img: "/institutions/dubai/dubai-1.jpg",
       },
       {
         name: "American University in Dubai (AUD)",
-        img: "https://www.aud.edu/media/wp2lyree/school-departments-aud_fj17393.jpg",
+        img: "/institutions/dubai/dubai-2.jpg",
         rank: "Top UAE",
       },
       {
         name: "Heriot-Watt University Dubai",
-
-        img: "https://design-middleeast.com/wp-content/uploads/2021/05/HWUD-Exterior-Night-3-scaled.jpg",
+        img: "/institutions/dubai/dubai-3.jpg",
         rank: "Top UAE",
       },
       {
         name: "University of Birmingham Dubai",
-        img: "https://archello.s3.eu-central-1.amazonaws.com/images/2022/07/08/hopkins-architects-university-of-birmingham-dubai-universities-archello.1657281534.5639.jpg",
+        img: "/institutions/dubai/dubai-4.jpg",
         rank: "Top UAE",
       },
     ],
@@ -1174,28 +1167,28 @@ export const countriesData = {
         name: "University of Dubai",
         location: "Academic City Emirates Road - Exit 49",
         desc: "The University of Dubai (UD) is recognized as a top-tier institution in the UAE, often ranked among the top 3 universities in Dubai specifically. It is known for high-quality, accredited business and law programs, often appearing in regional rankings for excellence in Dubai.",
-        img: "https://unixa.ud.ac.ae/05-3-1.jpg",
+        img: "/institutions/dubai/dubai-6.jpg",
         tag: "Top UAE",
       },
       {
         name: "American University in Dubai (AUD)",
         location: "Sheikh Zayed Rd - Al Sufouh - Dubai Media City",
         desc: "The American University in Dubai is a private for-profit university in Dubai, United Arab Emirates located in Dubai Media City. Founded in October 1995, AUD offers programs leading to bachelor's and master's degrees. Being the first private university in the UAE, it provides an American-style liberal education.",
-        img: "https://www.dubaieduguide.com/wp-content/uploads/cache/images/American-University/American-University-1791492022.jpg",
+        img: "/institutions/dubai/dubai-7.jpg",
         tag: "Top UAE",
       },
       {
         name: "Heriot-Watt University Dubai",
         location: "Al Sufouh - Dubai Knowledge Park",
         desc: "Heriot-Watt University Dubai Campus is a satellite campus of Heriot-Watt University based in Dubai, United Arab Emirates. Established in 2005, it was the first campus of an overseas university to open in Dubai International Academic City.",
-        img: "https://static.propsearch.ae/dubai-locations/heriot-watt-university-building-28803_xl.jpg",
+        img: "/institutions/dubai/dubai-8.jpg",
         tag: "Top UAE",
       },
       {
         name: "Middlesex University Dubai",
         location: "Block 16 - Knowledge Park - Dubai",
         desc: "Middlesex University Dubai is a top-ranked, 5-star KHDA-rated institution (2020, 2022) and the largest UK university in Dubai, with over 6,450 students. It offers over 90 accredited programs, featuring a vibrant, diverse campus with strong practical, research-focused education.",
-        img: "https://globxinternational.com/assets/images/Middlesex%20University%20Dubai.jpg",
+        img: "/institutions/dubai/dubai-9.jpg",
         tag: "Top UAE",
       },
       {
@@ -1203,7 +1196,7 @@ export const countriesData = {
         location:
           "Al Rowaiyah First - Academic City - Dubai - United Arab Emirates",
         desc: "The University of Birmingham Dubai is highly ranked, sharing the prestigious reputation of its UK parent institution, which is consistently placed in the world’s top 100 by major rankings.",
-        img: "https://globxinternational.com/assets/images/University%20of%20Birmingham%20Dubai.jpg",
+        img: "/institutions/dubai/dubai-10.jpg",
         tag: "Top UAE",
       },
     ],
@@ -1223,8 +1216,7 @@ export const countriesData = {
     path: "/countries/germany",
     hero: {
       image:
-        "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?q=80&w=2000&auto=format&fit=crop",
-      subtitle:
+      "/countries/New-Zealand.avif", subtitle:
         "Study in a peaceful country with high-quality education and stunning landscapes.",
     },
 
@@ -1241,8 +1233,7 @@ export const countriesData = {
     intro: {
       text: "New Zealand offers world-class education in a safe, welcoming, and beautiful environment. It is known for innovative teaching, research excellence, and a supportive student community.",
       highlight: "student-friendly nation",
-      image:
-        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/dc/e6/a1/enjoy-beautiful-views.jpg?w=500&h=500&s=1",
+      image: "/countrySideImg/newzeland.jpg",
     },
 
     tags: [
@@ -1257,21 +1248,21 @@ export const countriesData = {
       {
         name: "University of Auckland",
         rank: "Top 100 Global",
-        img: "https://images-intl.prod.aws.idp-connect.com/commimg/video/CH/myhc_372218.jpg",
+        img: "/institutions/newzeland/newzeland-1.jpg",
       },
       {
         name: "University of Otago",
-        img: "https://globxinternational.com/assets/images/University%20of%20Otago.jpeg",
+        img: "/institutions/newzeland/newzeland-2.jpeg",
         rank: "Top Rank",
       },
       {
         name: "Victoria University of Wellington",
-        img: "https://globxinternational.com/assets/images/Victoria%20University%20of%20Wellington.jpg",
+        img: "/institutions/newzeland/newzeland-3.jpg",
         rank: "Top Rank",
       },
       {
         name: "University of Canterbury",
-        img: "https://globxinternational.com/assets/images/University%20of%20Canterbury.jpg",
+        img: "/institutions/newzeland/newzeland-4.jpg",
         rank: "Top Rank",
       },
     ],
@@ -1300,35 +1291,35 @@ export const countriesData = {
         name: "University of Auckland",
         location: "Auckland",
         desc: "Top university in New Zealand.",
-        img: "https://www.internationalcollege.ac.nz/wp-content/uploads/2021/08/AB0968-Hi-Res-EDITedit-1024x929.jpg",
+        img: "/institutions/newzeland/newzeland-5.jpg",
         tag: "Top Rank",
       },
       {
         name: "University of Otago",
         location: "Dunedin North, Dunedin 9016, New Zealand",
         desc: "The University of Otago is a public research collegiate university based in Dunedin, Otago, New Zealand. It was established by ordinance of the Otago Provincial Council in 1869 and opened for teaching in 1871, making it New Zealand's oldest university.",
-        img: "https://nzhistory.govt.nz/sites/default/files/styles/wide/public/otago-university.jpg?itok=wFb8-vwo",
+        img: "/institutions/newzeland/newzeland-6.jpg",
         tag: "Top Rank",
       },
       {
         name: "Victoria University of Wellington",
         location: "Kelburn Parade, Kelburn, Wellington 6012",
         desc: "Victoria University of Wellington is consistently ranked among the top 1% of universities globally. As of 2026, it is ranked #240 in the QS World University Rankings and in the 401–500 band according to Times Higher Education (THE). It is recognized for high research performance and academic quality, often ranking within the top 2% of universities worldwide.",
-        img: "https://static.wixstatic.com/media/1af70b5973771d67736218fc1f7b24c8.jpg/v1/fill/w_640,h_768,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/1af70b5973771d67736218fc1f7b24c8.jpg",
+        img: "/institutions/newzeland/newzeland-7.avif",
         tag: "Top Rank",
       },
       {
         name: "University of Canterbury",
         location: "20 Kirkwood Avenue, Upper Riccarton, Christchurch 8041",
         desc: "The University of Canterbury is a public research university based in Christchurch, New Zealand. It was founded in 1873 as Canterbury College, the first constituent college of the University of New Zealand.",
-        img: "https://images-intl.prod.aws.idp-connect.com/commimg/myhotcourses/institution/CH/myhc_280599.jpg",
+        img: "/institutions/newzeland/newzeland-8.jpg",
         tag: "Top Rank",
       },
       {
         name: "Massey University",
         location: "Tennent Drive, Massey University, Turitea 4410,",
         desc: "Massey University is a public research university in New Zealand that provides internal and distance education. The university has campuses in Auckland, Palmerston North, and Wellington, as well as a branch campus in Singapore which was opened in 2024.",
-        img: "https://globxinternational.com/assets/images/Massey%20University.png",
+        img: "/institutions/newzeland/newzeland-9.png",
         tag: "Top Rank",
       },
     ],
@@ -1346,8 +1337,8 @@ export const countriesData = {
     flag: "/flags/Europe-Flag.jpg",
     desc: "Affordable education with diverse cultures & global exposure.",    path: "/countries/germany",
     hero: {
-      image: "https://cdn.wallpapersafari.com/82/13/C7UuWj.jpg",
-      subtitle:
+      image:
+      "/countries/Europe.webp ",      subtitle:
         "Explore diverse education systems across Europe with affordable and high-quality programs.",
     },
 
@@ -1364,8 +1355,7 @@ export const countriesData = {
     intro: {
       text: "Europe offers a diverse range of cultures, languages, and academic systems, with many countries providing low-cost or free education for international students.",
       highlight: "multiple countries",
-      image:
-        "https://i.natgeofe.com/n/075e4f53-f271-4f7a-855a-5eccdba43587/01_Europe_16x9.jpg?w=1200",
+      image: "/countrySideImg/Europe.avif",
     },
 
     tags: [
@@ -1380,23 +1370,23 @@ export const countriesData = {
       {
         name: "ETH Zurich",
         rank: "Top 10 Global",
-        img: "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/10/dda3fcf45cc285add0fad6a522e5ffba850c1712-90136686.jpg?ver=5566854b",
+        img: "/institutions/europe/europe-1.webp",
       },
 
       {
         name: "University of Oxford",
 
-        img: "https://globxinternational.com/assets/images/University%20of%20Oxford.jpg",
+        img: "/institutions/europe/europe-2.jpg",
         rank: "Top Europe",
       },
       {
         name: "University of Amsterdam",
-        img: "https://globxinternational.com/assets/images/University%20of%20Amsterdam.png",
+        img: "/institutions/europe/europe-3.png",
         rank: "Top Europe",
       },
       {
         name: "Sorbonne University",
-        img: "https://thumbs.dreamstime.com/b/sorbonne-university-paris-france-july-universite-de-famous-founded-robert-sorbon-one-first-colleges-europe-109652906.jpg",
+        img: "/institutions/europe/europe-4.webp",
         rank: "Top Europe",
       },
     ],
@@ -1425,35 +1415,35 @@ export const countriesData = {
         name: "University of Oxford",
         location: "Wellington Square, Oxford OX1 2JD",
         desc: "The University of Oxford is a collegiate research university in Oxford, England. There is evidence of teaching as early as 1096, making it the oldest university in the English-speaking world and the world's second-oldest university in continuous operation.",
-        img: "https://www.verdict.co.uk/wp-content/uploads/2017/02/shutterstock_299633474.jpg",
+        img: "/institutions/europe/europe-5.avif",
         tag: "Top Europe",
       },
       {
         name: "University of Amsterdam",
         location: "1012 WP Amsterdam, Netherlands",
         desc: "The University of Amsterdam is a public research university located in Amsterdam, Netherlands. Established in 1632 by municipal authorities, it is the fourth-oldest academic institution in the Netherlands still in operation.",
-        img: "https://images.shiksha.com/mediadata/images/1534247890phpRSfK7g.jpeg",
+        img: "/institutions/europe/europe-6.jpeg",
         tag: "Top Europe",
       },
       {
         name: "Sorbonne University",
         location: "21 Rue de l'École de Médecine, 75006 Paris",
         desc: "The University of Paris was the leading university in Paris, France, from 1150 to 1970, except for 1793–1806 during the French Revolution. Emerging around 1150 as a corporation associated with the cathedral school of Paris, it was considered the second-oldest university in Europe.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/4/46/P1300734_Paris_V_place_de_la_Sorbonne_rwk.jpg",
+        img: "/institutions/europe/europe-7.jpg",
         tag: "Top Europe",
       },
       {
         name: "University of Copenhagen",
         location: "Nørregade 10, 1165 København, Denmark",
         desc: "The University of Copenhagen is a public research university in Copenhagen, Denmark. Founded in 1479, the University of Copenhagen is the second-oldest university in Scandinavia, after Uppsala University.",
-        img: "https://globxinternational.com/assets/images/University%20of%20Copenhagen.jpg",
+        img: "/institutions/europe/europe-8.jpg",
         tag: "Top Europe",
       },
       {
         name: "ETH Zurich",
         location: " Rämistrasse 101, 8092 Zürich, Switzerland",
         desc: "ETH Zurich is a public university in Zurich, Switzerland. Founded in 1854, the university primarily teaches and conducts research in science, technology, engineering, and mathematics.",
-        img: "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2022/10/d5e5e007972cab63c036e3a4e3aee2b6-eth-zurich-data.jpg?resize=1200,1200",
+        img: "/institutions/europe/europe-9.webp",
         tag: "Top Europe",
       },
     ],
@@ -1473,8 +1463,7 @@ export const countriesData = {
   
     hero: {
       image:
-        "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=2000",
-      subtitle:
+      "/countries/France.avif", subtitle:
         "Experience world-class education in the heart of Europe, surrounded by art, culture, and global career opportunities.",
     },
   
@@ -1491,7 +1480,7 @@ export const countriesData = {
     intro: {
       text: "France is one of the most popular study destinations in Europe, attracting thousands of international students every year.",
       highlight: "especially from India and Africa",
-      image: "https://t3.ftcdn.net/jpg/01/47/49/76/360_F_147497684_2GfgE05sJ8hxeYsZZTm6tBu2EHCc98G2.jpg",
+      image: "/countrySideImg/france.jpg",
     },
   
     tags: [
@@ -1507,22 +1496,22 @@ export const countriesData = {
       {
         name: "PSL University",
         rank: "QS #24 (Global)",
-        img: "https://static.psl.eu/sites/default/files/2023-12/lp1_bloc_faq_3_1.jpg",
+        img: "/institutions/france/france-1.jpg",
       },
       {
         name: "Institut Polytechnique de Paris",
         rank: "QS #38 (Global)",
-        img: "https://www.polytechnique.edu/sites/default/files/styles/contenu_detail/public/content/pages/images/2022-01/49937893553_c7af609bf7_k.jpg?h=3eeff3df&itok=NOiqLmXz",
+        img: "/institutions/france/france-2.jpg",
       },
       {
         name: "Sorbonne University",
         rank: "QS #59 (Global)",
-        img: "https://www.parisdigest.com/photos/la-sorbonne-university.jpg",
+        img: "/institutions/france/france-3.jpg",
       },
       {
         name: "Université Paris-Saclay",
         rank: "QS #71 (Global)",
-        img: "https://media.licdn.com/dms/image/v2/C5612AQGVnNEzYYIKtg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520082969217?e=2147483647&v=beta&t=tSNh7PLIdymJIWnMsSPzw0R52JqzlmXTb0DV60bI0iM",
+        img: "/institutions/france/france-4.jpg",
       },
     ],
   
@@ -1561,35 +1550,35 @@ export const countriesData = {
         name: "PSL University",
         location: "Paris",
         desc: "A prestigious research university known for excellence in science, engineering, and humanities.",
-        img: "https://beyondthestates.com/wp-content/uploads/2023/06/63526a7a51a6548ea4321077_1.jpeg",
+        img: "/institutions/france/france-5.jpeg",
         tag: "Top Ranked",
       },
       {
         name: "Sorbonne University",
         location: "Paris",
         desc: "One of Europe’s oldest and most respected universities, strong in arts, science, and medicine.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/4/46/P1300734_Paris_V_place_de_la_Sorbonne_rwk.jpg",
+        img: "/institutions/france/france-6.jpg",
         tag: "Historic Excellence",
       },
       {
         name: "HEC Paris",
         location: "Jouy-en-Josas",
         desc: "A world-leading business school known for MBA and management programs.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/HEC_Paris_entr%C3%A9e.JPG/960px-HEC_Paris_entr%C3%A9e.JPG",
+        img: "/institutions/france/france-7.jpg",
         tag: "Top Business School",
       },
       {
         name: "École Polytechnique",
         location: "Palaiseau",
         desc: "Elite engineering school with strong focus on innovation, science, and technology.",
-        img: "https://www.ip-paris.fr/sites/default/files/pages/images/2023-11/50061017591_e625aaf40f_k.jpg",
+        img: "/institutions/france/france-8.jpg",
         tag: "Engineering Leader",
       },
       {
         name: "Université Paris-Saclay",
         location: "Paris-Saclay",
         desc: "Globally recognized for research in science, technology, and mathematics.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ch%C3%A2teau_de_Launay%2C_Universit%C3%A9_Paris-Saclay%2C_Orsay%2C_France.jpg",
+        img: "/institutions/france/france-9.jpg",
         tag: "Research Hub",
       },
     ],

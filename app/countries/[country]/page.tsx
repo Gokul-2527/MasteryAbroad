@@ -27,7 +27,7 @@ export default function CountryPage() {
           src={data.hero.image}
           alt={data.name}
           fill
-          className="object-cover brightness-50"
+          className="object-cover brightness-70"
           priority
         />
         <div className="relative z-10 text-center px-6">
@@ -139,6 +139,7 @@ export default function CountryPage() {
                   className="object-cover"
                   unoptimized
                   sizes="25vw"
+                  quality={80}
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4">
@@ -227,7 +228,7 @@ export default function CountryPage() {
                   <li key={i} className="flex justify-between text-sm">
                     <span className="text-gray-500">{c.category}</span>
                     <span className="font-semibold text-gray-900">
-                       {c.price}
+                      {c.price}
                     </span>
                   </li>
                 ))}
@@ -298,6 +299,7 @@ export default function CountryPage() {
                 src={uni.img}
                 alt={uni.name}
                 fill
+                quality={80}
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
 

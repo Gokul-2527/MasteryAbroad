@@ -115,6 +115,8 @@ export default function Navbar() {
                   width={170}
                   height={100}
                   className=""
+                  priority
+                  quality={80}
                 />
               </div>
               <span className="text-xl capitalize font-bold bg-linear-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
