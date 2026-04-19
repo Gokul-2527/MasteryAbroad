@@ -200,10 +200,10 @@ export default function Home() {
                 Book Free Consultation
               </button>
               <Link
-                href="/courses/undergraduate"
+                href="/courseLists"
                 className="border border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition-all"
               >
-                Explore Programs
+                Explore Courses
               </Link>
             </div>
           </div>

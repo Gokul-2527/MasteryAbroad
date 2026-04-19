@@ -15,7 +15,8 @@ import {
 import { FaFacebook } from "react-icons/fa";
 import { BsInstagram, BsTwitter } from "react-icons/bs";
 import { LiaLinkedin } from "react-icons/lia";
-import emailjs from "emailjs-com";
+import emailjs, { EmailJSResponseStatus } from "@emailjs/browser";
+import toast, { Toaster } from "react-hot-toast";
 export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: "",
@@ -30,7 +31,7 @@ export default function ContactPage() {
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >,
+    >
   ) => {
     setFormData({
       ...formData,
@@ -38,11 +39,13 @@ export default function ContactPage() {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    emailjs
-      .send(
+    const toastId = toast.loading("Sending message...");
+
+    try {
+      const result = await emailjs.send(
         "service_n85a26r",
         "template_74ozj4c",
         {
@@ -52,27 +55,27 @@ export default function ContactPage() {
           subject: formData.subject,
           message: formData.message,
         },
-        "HQn9xmQ5mqq6yhzQt",
-      )
-      .then(
-        (result) => {
-          console.log(result.text);
-          setIsSubmitted(true);
-          setTimeout(() => setIsSubmitted(false), 3000);
-          setFormData({
-            name: "",
-            email: "",
-            phone: "",
-            subject: "",
-            message: "",
-          });
-        },
-        (error) => {
-          console.log(error.text);
-        },
+        "HQn9xmQ5mqq6yhzQt"
       );
-  };
 
+      if (result.text === "OK") {
+        toast.success("Message sent successfully!", { id: toastId });
+
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          subject: "",
+          message: "",
+        });
+      } else {
+        toast.error("Something went wrong", { id: toastId });
+      }
+    } catch (error) {
+      toast.error("Failed to send message", { id: toastId });
+      console.error(error);
+    }
+  };
   const contactInfo = [
     {
       icon: <MapPin className="w-6 h-6" />,
@@ -129,6 +132,7 @@ export default function ContactPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Hero Section */}
+      <Toaster position="top-right" />
       <section className="relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 pt-32 pb-20">
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-[url('/api/placeholder/1920/1080')] opacity-5" />
@@ -276,7 +280,7 @@ export default function ContactPage() {
                       Phone Number
                     </label>
                     <input
-                      type="tel"
+                      type="number"
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}

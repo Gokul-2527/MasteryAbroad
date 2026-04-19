@@ -10,7 +10,8 @@ import {
   MessageSquare,
   PenTool,
 } from "lucide-react"; // Optional: lucide-react for icons
-import emailjs from "emailjs-com";
+import emailjs, { EmailJSResponseStatus } from "@emailjs/browser";
+import toast, { Toaster } from "react-hot-toast";
 
 type FormData = {
   name: string;
@@ -39,18 +40,24 @@ export default function ContactForm({
     message: "",
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
-
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
   ) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    emailjs
-      .send(
+    const toastId = toast.loading("Sending message...");
+
+    try {
+      const result: EmailJSResponseStatus = await emailjs.send(
         "service_n85a26r",
         "template_74ozj4c",
         {
@@ -60,25 +67,29 @@ export default function ContactForm({
           subject: formData.subject,
           message: formData.message,
         },
-        "HQn9xmQ5mqq6yhzQt",
-      )
-      .then(
-        (result) => {
-          console.log(result.text);
-          setIsSubmitted(true);
-          setTimeout(() => setIsSubmitted(false), 3000);
-          setFormData({
-            name: "",
-            email: "",
-            phone: "",
-            subject: "",
-            message: "",
-          });
-        },
-        (error) => {
-          console.log(error.text);
-        },
+        "HQn9xmQ5mqq6yhzQt"
       );
+
+      if (result.text === "OK") {
+        toast.success("Message sent successfully!", { id: toastId });
+
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          subject: "",
+          message: "",
+        });
+        setTimeout(() => {
+          onClose();
+        }, 2000);
+      } else {
+        toast.error("Something went wrong", { id: toastId });
+      }
+    } catch (error: unknown) {
+      toast.error("Failed to send message", { id: toastId });
+      console.error(error);
+    }
   };
 
   if (!open) return null;
@@ -88,6 +99,7 @@ export default function ContactForm({
       className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm transition-opacity"
       onClick={onClose}
     >
+      <Toaster position="top-right" />
       <div
         className="bg-white w-full max-w-lg rounded-3xl p-8 relative shadow-2xl border border-slate-100 animate-in fade-in zoom-in duration-300"
         onClick={(e) => e.stopPropagation()}
@@ -149,27 +161,35 @@ export default function ContactForm({
                 Phone (Optional)
               </label>
               <input
-                type="tel"
+                type="number"
                 name="phone"
-                placeholder="+1 (555) 000-0000"
+                placeholder="+91 12345 67890"
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all placeholder:text-slate-400"
               />
             </div>
 
-            <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-700 ml-1">
-                Subject
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Subject *
               </label>
-              <input
-                type="text"
+              <select
                 name="subject"
-                placeholder="How can we help?"
                 value={formData.subject}
                 onChange={handleChange}
-                className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all placeholder:text-slate-400"
-              />
+                required
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all outline-none"
+              >
+                <option value="">Select a subject</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Admissions Guidance">Admissions Guidance</option>
+                <option value="Visa Assistance">Visa Assistance</option>
+                <option value="Scholarship Information">
+                  Scholarship Information
+                </option>
+                <option value="Other">Other</option>
+              </select>
             </div>
           </div>
 
