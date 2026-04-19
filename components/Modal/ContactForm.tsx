@@ -9,6 +9,7 @@ import {
   Phone,
   MessageSquare,
   PenTool,
+  CheckCircle2,
 } from "lucide-react"; // Optional: lucide-react for icons
 import emailjs from "emailjs-com";
 
@@ -109,6 +110,15 @@ export default function ContactForm({
             Have a question? We'd love to help you out.
           </p>
         </div>
+
+        {isSubmitted && (
+          <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center gap-3">
+            <CheckCircle2 className="w-5 h-5 text-emerald-500" />
+            <p className="text-emerald-700">
+              Message sent successfully! We'll contact you soon.
+            </p>
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} className="space-y-5">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
