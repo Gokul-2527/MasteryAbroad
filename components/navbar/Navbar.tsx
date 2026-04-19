@@ -106,19 +106,28 @@ export default function Navbar() {
         }`}
       >
         <div className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs sm:text-sm">
-          <div className="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between gap-4">
+          <div className="w-full px-4 py-2 flex items-center justify-between gap-4">
             {/* Left: Headline */}
             <div className="flex-1 overflow-hidden whitespace-nowrap">
-              <p className="animate-marquee font-medium">
+              <p className="animate-marquee font-medium text-sm md:text-base">
+                {/* Main text - visible on all */}
                 Study in USA, UK, Canada & Europe — End-to-End Admission, Visa &
                 Scholarship Support
+                {/* Mobile-only extra text */}
+                <span className="md:hidden inline ml-3 text-white/90">
+                  🎯 Personalized Guidance | High Visa Success | Free
+                  Consultation | Admissions Open for 2026 Intake | Limited Seats
+                  Available
+                </span>
               </p>
             </div>
 
             {/* Right: Trust + CTA */}
-            <div className="hidden md:flex items-center gap-4">
+            <div className="hidden lg:flex items-center gap-4">
               <span className="text-white/90">
                 🎯 Personalized Guidance | High Visa Success | Free Consultation
+                | Admissions Open for 2026 Intake | Limited Seats Available Book
+                your slots
               </span>
 
               <button

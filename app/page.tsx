@@ -856,67 +856,7 @@ export default function Home() {
           </p>
         </div>
       </section>
-      <section className="py-24 bg-linear-to-br from-white to-gray-100 relative overflow-hidden">
-        {/* Decorative Background Element */}
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-50 rounded-full blur-3xl opacity-50" />
-        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-50 rounded-full blur-3xl opacity-50" />
-
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
-          <div className="bg-white rounded-[3rem] shadow-2xl shadow-blue-900/10 border border-gray-100 overflow-hidden">
-            <div className="grid grid-cols-1 lg:grid-cols-2">
-              {/* Left Side: Text Content */}
-              <div className="p-10 md:p-16 lg:p-20">
-                <h2 className="text-blue-600 font-bold tracking-widest uppercase text-sm mb-4">
-                  Contact Us
-                </h2>
-                <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                  Let’s Discuss <br /> The Details
-                </h3>
-                <p className="text-gray-600 text-lg mb-10 leading-relaxed max-w-md">
-                  We provide personalized solutions, selecting the ideal country
-                  and status, and guide you through every step of the process.
-                </p>
-                <div className="flex items-center gap-3 mb-8 bg-green-50 rounded-xl p-4 max-w-md">
-                  <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center">
-                    <svg
-                      className="w-5 h-5 text-white"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="font-semibold text-gray-800">
-                      Free Consultation
-                    </p>
-                    <p className="text-sm text-gray-500">
-                      No hidden charges, 100% transparent
-                    </p>
-                  </div>
-                </div>
-                <div className="flex flex-col sm:flex-row gap-4">
-                  {/* <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-bold text-lg shadow-lg shadow-blue-200 transition-all hover:-translate-y-1 active:scale-95">
-                    Book a Call Now
-                  </button> */}
-                  <button
-                    onClick={() => {
-                      router.push("/courseLists");
-                    }}
-                    className="border-2 border-gray-200 hover:border-blue-600 hover:text-blue-600 text-gray-700 px-8 py-4 rounded-2xl font-bold text-lg transition-all"
-                  >
-                    View All Services
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>{" "}
+      {/*  */}
       <ContactForm
         headerText="Book Free Consultation"
         open={open}
