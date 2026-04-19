@@ -5,6 +5,10 @@ import { X, Mail, MapPin, Phone, ArrowRight, ArrowUp } from "lucide-react";
 import { FaFacebook } from "react-icons/fa";
 import { BsInstagram } from "react-icons/bs";
 import { LiaLinkedin } from "react-icons/lia";
+import { FaWhatsapp } from "react-icons/fa";
+import { countriesData } from "@/data/countries";
+import { coursesData } from "@/data/courses";
+import { Autocomplete, TextField } from "@mui/material";
 
 export default function Footer() {
   const [showScroll, setShowScroll] = useState(false);
@@ -74,9 +78,187 @@ export default function Footer() {
     },
   ];
 
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const [formData, setFormData] = useState({
+    name: "",
+    country: "",
+    course: "",
+  });
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
+  ) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+  const countryOptions = Object.values(countriesData);
+  const courseOptions = Object.values(coursesData);
+  const whatsappNumber = "919345108970";
+
+  const handleSubmit = () => {
+    const { name, country, course } = formData;
+
+    if (!name || !country || !course) {
+      alert("Please fill all fields");
+      return;
+    }
+
+    const message = encodeURIComponent(
+      `Hi, this is ${name}.
+  I’m interested in studying in ${country}.
+  I would like to know more about ${course} programs, admission process, visa, and scholarships.`
+    );
+
+    const link = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+    // ✅ Open WhatsApp FIRST
+    window.open(link, "_blank");
+
+    // ✅ Then reset form
+    setFormData({
+      name: "",
+      country: "",
+      course: "",
+    });
+
+    // ✅ Close modal
+    setIsModalOpen(false);
+  };
   return (
     <footer className="primary-bg text-white pt-20 pb-10 relative overflow-hidden">
-      {/* Scroll to Top */}
+      {isModalOpen && (
+        <div
+          className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-[100]"
+          onClick={() => setIsModalOpen(false)}
+        >
+          <div
+            className="bg-white p-5 rounded-2xl w-[90%] max-w-md shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Header */}
+            <div className="relative border-b border-gray-100 pb-4 mb-4">
+              <h2 className="text-xl font-bold text-gray-800 text-center">
+                Quick Enquiry
+              </h2>
+              <p className="text-sm text-gray-500 text-center mt-1">
+                Fill in your details to get started
+              </p>
+
+              <button
+                onClick={() => setIsModalOpen(false)}
+                className="absolute top-0 right-0 text-gray-400 hover:text-gray-600"
+              >
+                ✕
+              </button>
+            </div>
+
+            {/* Form */}
+            <div className="space-y-4 ">
+              {/* Name */}
+              <TextField
+                className="mt-3"
+                fullWidth
+                label="Your Name"
+                variant="outlined"
+                value={formData.name}
+                onChange={(e) =>
+                  setFormData({ ...formData, name: e.target.value })
+                }
+                sx={{
+                  "& .MuiOutlinedInput-root": {
+                    borderRadius: "12px",
+                  },
+                }}
+              />
+
+              {/* Country Autocomplete */}
+              <Autocomplete
+                className="mt-3"
+                options={Object.values(countriesData).map((c: any) => ({
+                  label: c.name,
+                }))}
+                value={
+                  Object.values(countriesData)
+                    .map((c: any) => ({ label: c.name }))
+                    .find((c) => c.label === formData.country) || null
+                }
+                onChange={(e, newValue) =>
+                  setFormData({
+                    ...formData,
+                    country: newValue?.label || "",
+                  })
+                }
+                renderInput={(params) => (
+                  <TextField
+                    {...params}
+                    label="Select Country"
+                    variant="outlined"
+                  />
+                )}
+                sx={{
+                  "& .MuiOutlinedInput-root": {
+                    borderRadius: "12px",
+                  },
+                }}
+              />
+
+              {/* Course Autocomplete */}
+              <Autocomplete
+                options={Object.values(coursesData).map((c: any) => ({
+                  label: c.name,
+                }))}
+                value={
+                  Object.values(coursesData)
+                    .map((c: any) => ({ label: c.name }))
+                    .find((c) => c.label === formData.course) || null
+                }
+                onChange={(e, newValue) =>
+                  setFormData({
+                    ...formData,
+                    course: newValue?.label || "",
+                  })
+                }
+                renderInput={(params) => (
+                  <TextField
+                    {...params}
+                    label="Select Course"
+                    variant="outlined"
+                  />
+                )}
+                sx={{
+                  "& .MuiOutlinedInput-root": {
+                    borderRadius: "12px",
+                  },
+                }}
+              />
+            </div>
+
+            {/* Buttons */}
+            <div className="flex gap-3 mt-6">
+              <button
+                onClick={() => setIsModalOpen(false)}
+                className="flex-1 py-2.5 rounded-xl bg-gray-100 text-gray-700 font-medium hover:bg-gray-200"
+              >
+                Cancel
+              </button>
+
+              <button
+                onClick={handleSubmit}
+                className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold hover:from-green-600 hover:to-emerald-700 shadow-md"
+              >
+                Continue
+              </button>
+            </div>
+
+            {/* Footer */}
+            <p className="text-sm text-center text-gray-400 mt-4 pt-2 border-t border-gray-100">
+              We'll never share your information with third parties
+            </p>
+            <p className="text-xs text-center text-gray-400 ">
+              Get a callback in 10 minutes
+            </p>
+          </div>
+        </div>
+      )}
       <button
         onClick={scrollTop}
         className={`fixed bottom-8 right-8 z-50 p-3 rounded-full bg-blue-500 text-white shadow-2xl transition-all duration-500 hover:bg-blue-600 hover:-translate-y-2 ${
@@ -87,7 +269,21 @@ export default function Footer() {
       >
         <ArrowUp className="w-6 h-6 animate-bounce" />
       </button>
+      <div
+        onClick={() => setIsModalOpen(true)}
+        className={`fixed right-8 z-50 cursor-pointer transition-all duration-500 ${
+          showScroll ? "bottom-28" : "bottom-8"
+        }`}
+      >
+        <div className="relative flex items-center justify-center">
+          <span className="absolute w-16 h-16 rounded-full bg-green-500 opacity-30 animate-ping"></span>
+          <span className="absolute w-20 h-20 rounded-full bg-green-500 opacity-20 animate-ping delay-200"></span>
 
+          <div className="relative w-14 h-14 flex items-center justify-center rounded-full bg-green-500 text-white shadow-2xl animate-[heartbeat_1.5s_ease-in-out_infinite]">
+            <FaWhatsapp className="w-7 h-7" />
+          </div>
+        </div>
+      </div>
       {/* Glow */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-[120px] z-0" />
 

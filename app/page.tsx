@@ -72,8 +72,8 @@ export default function Home() {
     },
     {
       name: "Pavini Chowdary",
-      university: "University of Oxford",
-      country: "UK",
+      university: "IT IS Ulster University",
+      country: "Ireland",
       rating: 5,
       image: "/students/People.jpg",
       desc: "Guidance on applications and scholarships really helped me secure my place in the UK. The process felt structured and stress-free.",
@@ -88,7 +88,7 @@ export default function Home() {
     },
     {
       name: "Saradhi Goud",
-      university: "Harvard University",
+      university: "Southern New Hampshire University",
       country: "USA",
       rating: 5,
       image: "/students/People.jpg",

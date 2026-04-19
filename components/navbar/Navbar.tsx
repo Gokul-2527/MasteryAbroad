@@ -105,6 +105,31 @@ export default function Navbar() {
             : "bg-white border-b border-gray-100"
         }`}
       >
+        <div className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs sm:text-sm">
+          <div className="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between gap-4">
+            {/* Left: Headline */}
+            <div className="flex-1 overflow-hidden whitespace-nowrap">
+              <p className="animate-marquee font-medium">
+                Study in USA, UK, Canada & Europe — End-to-End Admission, Visa &
+                Scholarship Support
+              </p>
+            </div>
+
+            {/* Right: Trust + CTA */}
+            <div className="hidden md:flex items-center gap-4">
+              <span className="text-white/90">
+                🎯 Personalized Guidance | High Visa Success | Free Consultation
+              </span>
+
+              <button
+                onClick={() => setOpen(true)}
+                className="bg-white text-blue-600 px-3 py-1 rounded-md text-xs font-semibold hover:bg-gray-100 transition"
+              >
+                Enquire Now
+              </button>
+            </div>
+          </div>
+        </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16 lg:h-20">
             {/* Logo */}
@@ -249,7 +274,7 @@ export default function Navbar() {
                 {/* <User className="w-4 h-4" />
                 Sign In */}
               </Link>
-              <button className="group relative overflow-hidden bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
+              {/* <button className="group relative overflow-hidden bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg shadow-blue-200 hover:shadow-xl transition-all duration-300">
                 <span
                   onClick={() => setOpen(true)}
                   className="relative z-10 flex items-center gap-2"
@@ -258,7 +283,7 @@ export default function Navbar() {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
                 <div className="absolute inset-0 bg-linear-to-r from-blue-700 to-cyan-700 opacity-0 group-hover:opacity-100 transition-opacity" />
-              </button>
+              </button> */}
             </div>
 
             {/* Mobile Menu Button */}
@@ -355,7 +380,7 @@ export default function Navbar() {
               </div>
 
               {/* Mobile Actions */}
-              <div className="pt-4 px-4 space-y-2 border-t border-gray-100 mt-4">
+              {/* <div className="pt-4 px-4 space-y-2 border-t border-gray-100 mt-4">
                 <Link
                   href="/login"
                   onClick={() => setMobileMenuOpen(false)}
@@ -363,14 +388,14 @@ export default function Navbar() {
                 >
                   {/* <User className="w-4 h-4" />
                   Sign In */}
-                </Link>
-                <button
+              {/* </Link> */}
+              {/* <button
                   onClick={() => setOpen(true)}
                   className="w-full bg-linear-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg"
                 >
                   Contact Now
                 </button>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
