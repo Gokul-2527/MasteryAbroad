@@ -99,11 +99,7 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-          scrolled
-            ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100"
-            : "bg-white border-b border-gray-100"
-        }`}
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-[#020024] backdrop-blur-md shadow-lg border-b border-white/10`}
       >
         <div className="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs sm:text-sm">
           <div className="w-full px-4 py-2 flex items-center justify-between gap-4">
@@ -146,7 +142,7 @@ export default function Navbar() {
               <div className="relative w-20 h-20 flex items-center justify-center">
                 {/* <GraduationCap className="w-5 h-5 text-white" /> */}
                 <Image
-                  src="/Logo.png"
+                  src="/Logo2.png"
                   alt="Logo"
                   width={170}
                   height={100}
@@ -155,7 +151,7 @@ export default function Navbar() {
                   quality={80}
                 />
               </div>
-              <span className="text-xl capitalize font-bold bg-linear-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
+              <span className="text-xl capitalize font-bold bg-linear-to-r from-white to-gray-200 bg-clip-text text-transparent">
                 MASTERYABROAD
               </span>
             </Link>
@@ -167,40 +163,77 @@ export default function Navbar() {
                 <Link
                   key={item.name}
                   href={item.path}
-                  className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
-                    isActive(item.path)
-                      ? "text-blue-600 bg-blue-50"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
-                  }`}
+                  className="group relative px-4 py-2 text-sm font-medium transition-all duration-300"
+                  style={{
+                    color: isActive(item.path) ? "#FFD700" : "#9CA3AF",
+                  }}
                 >
-                  {item.name}
+                  <span className="relative inline-block">
+                    {item.name}
+
+                    {/* Bottom Border - Gold with animation */}
+                    <span
+                      className={`absolute left-0 -bottom-1 h-0.5 bg-gradient-to-r from-[#FFD700] to-[#FFED4E] transition-all duration-300 ${
+                        isActive(item.path)
+                          ? "w-full"
+                          : "w-0 group-hover:w-full"
+                      }`}
+                      style={{
+                        boxShadow: "0 0 8px rgba(255, 215, 0, 0.6)",
+                      }}
+                    />
+
+                    {/* Glow effect on hover */}
+                    <span
+                      className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                      style={{
+                        textShadow: "0 0 8px rgba(255, 215, 0, 0.5)",
+                      }}
+                    />
+                  </span>
                 </Link>
               ))}
 
               {/* Countries Dropdown */}
               <div className="relative">
+                {/* Button */}
                 <button
                   onMouseEnter={() => setCountryOpen(true)}
                   onMouseLeave={() => setCountryOpen(false)}
-                  className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
-                    countryOpen
-                      ? "text-blue-600 bg-blue-50"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
-                  }`}
+                  className="group flex items-center gap-1 px-4 py-2 text-sm font-medium transition-all duration-300"
+                  style={{
+                    color: countryOpen ? "#FFD700" : "#9CA3AF",
+                  }}
                 >
                   <Globe className="w-4 h-4" />
-                  <span>Countries</span>
+
+                  {/* Label + underline */}
+                  <span className="relative inline-block">
+                    Countries
+                    <span
+                      className={`absolute left-0 -bottom-1 h-0.5 bg-gradient-to-r from-[#FFD700] to-[#FFED4E] transition-all duration-300 ${
+                        countryOpen ? "w-full" : "w-0 group-hover:w-full"
+                      }`}
+                      style={{
+                        boxShadow: "0 0 8px rgba(255, 215, 0, 0.6)",
+                      }}
+                    />
+                  </span>
+
                   <ChevronDown
-                    className={`w-4 h-4 transition-transform duration-200 ${
-                      countryOpen ? "rotate-180" : ""
+                    className={`w-4 h-4 transition-all duration-300 ${
+                      countryOpen
+                        ? "rotate-180 text-[#FFD700]"
+                        : "text-gray-400"
                     }`}
                   />
                 </button>
 
+                {/* Dropdown */}
                 <div
                   onMouseEnter={() => setCountryOpen(true)}
                   onMouseLeave={() => setCountryOpen(false)}
-                  className={`absolute top-full left-0 mt-2 w-64 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden transition-all duration-200 ${
+                  className={`absolute top-full left-0 mt-3 w-64 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden transition-all duration-300 ${
                     countryOpen
                       ? "opacity-100 visible translate-y-0"
                       : "opacity-0 invisible -translate-y-2"
@@ -211,13 +244,18 @@ export default function Navbar() {
                       <Link
                         key={idx}
                         href={country.path}
-                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group"
+                        className="relative group flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-300 hover:bg-[#030035]/5"
                       >
-                        <span className="text-2xl">{country.flag}</span>
-                        <span className="flex-1 text-sm font-medium text-gray-700 group-hover:text-blue-600">
+                        {/* Left gold indicator */}
+                        {/* <span className="absolute left-0 top-0 h-full w-[2px] bg-[#FFD700] scale-y-0 group-hover:scale-y-100 transition-transform origin-top" /> */}
+
+                        <span className="text-xl">{country.flag}</span>
+
+                        <span className="flex-1 text-sm font-medium text-gray-700 transition-all duration-300 ">
                           {country.name}
                         </span>
-                        <ArrowRight className="w-4 h-4 text-gray-400 opacity-0 group-hover:opacity-100 transition-all" />
+
+                        <ArrowRight className="w-4 h-4 text-gray-400 opacity-0 group-hover:opacity-100  transition-all" />
                       </Link>
                     ))}
                   </div>
@@ -225,21 +263,34 @@ export default function Navbar() {
               </div>
 
               {/* Courses Dropdown */}
-              <div className="relative">
+              <div className="relative group">
+                {/* Button */}
                 <button
                   onMouseEnter={() => setCourseOpen(true)}
                   onMouseLeave={() => setCourseOpen(false)}
-                  className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
-                    courseOpen
-                      ? "text-blue-600 bg-blue-50"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
-                  }`}
+                  className="flex items-center gap-1 px-4 py-2 text-sm font-medium transition-all duration-300"
+                  style={{
+                    color: courseOpen ? "#FFD700" : "#9CA3AF",
+                  }}
                 >
                   <BookOpen className="w-4 h-4" />
-                  <span>Courses</span>
+
+                  <span className="relative">
+                    Courses
+                    {/* Gold underline */}
+                    <span
+                      className={`absolute left-0 -bottom-1 h-[2px] bg-gradient-to-r from-[#FFD700] to-[#FFED4E] transition-all duration-300 ${
+                        courseOpen ? "w-full" : "w-0 group-hover:w-full"
+                      }`}
+                      style={{
+                        boxShadow: "0 0 8px rgba(255,215,0,0.6)",
+                      }}
+                    />
+                  </span>
+
                   <ChevronDown
-                    className={`w-4 h-4 transition-transform duration-200 ${
-                      courseOpen ? "rotate-180" : ""
+                    className={`w-4 h-4 transition-transform duration-300 ${
+                      courseOpen ? "rotate-180 text-[#FFD700]" : ""
                     }`}
                   />
                 </button>
@@ -247,7 +298,7 @@ export default function Navbar() {
                 <div
                   onMouseEnter={() => setCourseOpen(true)}
                   onMouseLeave={() => setCourseOpen(false)}
-                  className={`absolute top-full left-0 mt-2 w-72 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden transition-all duration-200 ${
+                  className={`absolute top-full left-0 mt-3 w-72 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden transition-all duration-300 ${
                     courseOpen
                       ? "opacity-100 visible translate-y-0"
                       : "opacity-0 invisible -translate-y-2"
@@ -258,15 +309,23 @@ export default function Navbar() {
                       <Link
                         key={idx}
                         href={course.path}
-                        className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group"
+                        className="relative group flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-300 hover:bg-[#030035]/5"
                       >
-                        <span className="w-6 h-6 text-blue-600">
+                        {/* Left gold indicator (same as countries) */}
+                        {/* <span className="absolute left-0 top-0 h-full w-[2px] bg-[#FFD700] scale-y-0 group-hover:scale-y-100 transition-transform duration-300 origin-top" /> */}
+
+                        {/* Icon */}
+                        <span className="w-6 h-6 text-gray-600  transition">
                           {courseIcons[course.key]}
                         </span>
-                        <span className="flex-1 text-sm font-medium text-gray-700 group-hover:text-blue-600">
+
+                        {/* Text */}
+                        <span className="flex-1 text-sm font-medium text-gray-700 transition-all duration-300 ">
                           {course.name}
                         </span>
-                        <ArrowRight className="w-4 h-4 text-gray-400 opacity-0 group-hover:opacity-100 transition-all" />
+
+                        {/* Arrow */}
+                        <ArrowRight className="w-4 h-4 text-gray-400 opacity-0 group-hover:opacity-100  transition-all duration-300" />
                       </Link>
                     ))}
                   </div>
@@ -298,12 +357,12 @@ export default function Navbar() {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+              className="lg:hidden p-2 rounded-lg  hover:text-white text-[#020024] transition-colors"
             >
               {mobileMenuOpen ? (
-                <X className="w-6 h-6 text-gray-600" />
+                <X className="w-6 h-6 text-white" />
               ) : (
-                <Menu className="w-6 h-6 text-gray-600" />
+                <Menu className="w-6 h-6 text-white" />
               )}
             </button>
           </div>
@@ -311,7 +370,7 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         <div
-          className={`lg:hidden fixed inset-x-0 top-16 bg-white border-b border-gray-100 shadow-xl transition-all duration-300 ${
+          className={`lg:hidden fixed inset-x-0 top-20 bg-[#020024] border-b border-gray-100 shadow-xl transition-all duration-300 ${
             mobileMenuOpen
               ? "opacity-100 visible translate-y-0"
               : "opacity-0 invisible -translate-y-4"
@@ -329,7 +388,7 @@ export default function Navbar() {
                   className={`block px-4 py-3 rounded-xl text-base font-medium transition-colors ${
                     isActive(item.path)
                       ? "text-blue-600 bg-blue-50"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
+                      : "text-gray-100 hover:text-blue-600 hover:bg-gray-50"
                   }`}
                 >
                   {item.name}
@@ -339,8 +398,8 @@ export default function Navbar() {
               {/* Mobile Countries Section */}
               <div className="px-4 py-2">
                 <div className="flex items-center gap-2 mb-3">
-                  <Globe className="w-4 h-4 text-gray-400" />
-                  <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+                  <Globe className="w-4 h-4 text-white" />
+                  <span className="text-xs font-semibold text-white uppercase tracking-wider">
                     Study Destinations
                   </span>
                 </div>
@@ -350,12 +409,10 @@ export default function Navbar() {
                       key={idx}
                       href={country.path}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-gray-50 transition-colors"
+                      className="flex items-center gap-2 px-3 py-2 text-white hover:text-[#020024] rounded-lg hover:bg-gray-50 transition-colors"
                     >
-                      <span>{country.flag}</span>
-                      <span className="text-sm text-gray-600">
-                        {country.name}
-                      </span>
+                      <span className="">{country.flag}</span>
+                      <span className="text-sm ">{country.name}</span>
                     </Link>
                   ))}
                 </div>
@@ -364,8 +421,8 @@ export default function Navbar() {
               {/* Mobile Courses Section */}
               <div className="px-4 py-2">
                 <div className="flex items-center gap-2 mb-3">
-                  <BookOpen className="w-4 h-4 text-gray-400" />
-                  <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+                  <BookOpen className="w-4 h-4 text-white" />
+                  <span className="text-xs font-semibold text-white uppercase tracking-wider">
                     Popular Programs
                   </span>
                 </div>
@@ -375,14 +432,12 @@ export default function Navbar() {
                       key={idx}
                       href={course.path}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-50 transition-colors"
+                      className="flex items-center gap-3 px-3 py-2 rounded-lg text-white hover:text-[#020024] hover:bg-gray-50 transition-colors"
                     >
-                      <span className="w-6 h-6 text-blue-600">
+                      <span className="w-6 h-6 ">
                         {courseIcons[course.key]}
                       </span>
-                      <span className="text-sm text-gray-600">
-                        {course.name}
-                      </span>
+                      <span className="text-sm ">{course.name}</span>
                     </Link>
                   ))}
                 </div>
