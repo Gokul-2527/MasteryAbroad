@@ -22,6 +22,8 @@ import {
   Shield,
   ChevronRight,
   CheckCircle,
+  FileDown,
+  LucideIcon,
 } from "lucide-react";
 import worldRotate from "../assets/lottie/World-rotation.json";
 import worldMap from "../assets/lottie/World-map.json";
@@ -43,6 +45,15 @@ const iconMap: Record<string, React.ReactNode> = {
   idea: <Lightbulb />,
   health: <Briefcase />, // you can change later
 };
+type LeadMagnet = {
+  id: string;
+  title: string;
+  description: string;
+  color: string;
+  icon?: LucideIcon; // ✅ correct type
+  image?: string; // ✅ for png
+  file?: string;
+};
 export default function Home() {
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -61,8 +72,10 @@ export default function Home() {
       id: "universities",
       title: "Top 100 Universities List PDF",
       description: "Rankings, fees, scholarships, and requirements",
-      icon: FileText,
+      // icon: FileDown,
       color: "bg-blue-500",
+      image: "/pdf.png",
+      file: "/pdfs/top-100-universities.pdf",
     },
     {
       id: "scholarship",
@@ -72,7 +85,18 @@ export default function Home() {
       color: "bg-green-500",
     },
   ];
+  const handleMagnetClick = (magnet: any) => {
+    setSelectedMagnet(magnet.id);
 
+    if (magnet.file) {
+      const link = document.createElement("a");
+      link.href = magnet.file;
+      link.setAttribute("download", "");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+  };
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedMagnet) {
@@ -823,22 +847,44 @@ export default function Home() {
             {leadMagnets.map((magnet) => (
               <div
                 key={magnet.id}
-                onClick={() => setSelectedMagnet(magnet.id)}
-                className={`cursor-pointer rounded-xl p-5 transition-all duration-300 ${
+                onClick={() => handleMagnetClick(magnet)}
+                className={`cursor-pointer rounded-xl p-5 transition-all duration-300 relative ${
                   selectedMagnet === magnet.id
                     ? "ring-2 ring-blue-500 shadow-lg bg-white"
                     : "bg-white hover:shadow-md"
                 }`}
               >
-                <div
-                  className={`${magnet.color} w-12 h-12 rounded-lg flex items-center justify-center mb-3`}
-                >
-                  <magnet.icon className="w-6 h-6 text-white" />
+                {/* Icon */}
+                <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-3 overflow-hidden bg-gray-100">
+                  {magnet.image ? (
+                    <img
+                      src={magnet.image}
+                      alt="PDF"
+                      className="w-full h-full object-cover"
+                    />
+                  ) : magnet.icon ? (
+                    <magnet.icon className="w-6 h-6 text-white" />
+                  ) : null}
                 </div>
+
+                {/* Title */}
                 <h3 className="font-semibold text-gray-800 mb-1">
                   {magnet.title}
                 </h3>
-                <p className="text-gray-500 text-sm">{magnet.description}</p>
+
+                {/* Description */}
+                <p className="text-gray-500 text-sm mb-2">
+                  {magnet.description}
+                </p>
+
+                {/* Download hint */}
+                {magnet.file && (
+                  <p className="text-xs text-blue-600 mt-2 font-medium">
+                    ⬇ Click to download PDF
+                  </p>
+                )}
+
+                {/* Selected */}
                 {selectedMagnet === magnet.id && (
                   <CheckCircle className="w-5 h-5 text-green-500 mt-2" />
                 )}
