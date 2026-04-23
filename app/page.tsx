@@ -295,22 +295,22 @@ export default function Home() {
           priority
           className="object-cover scale-105" // Slight scale for depth
         />
-        <div className="absolute inset-0 bg-linear-to-r from-black/80 via-black/40 to-transparent" />
+        <div className="absolute  inset-0 bg-linear-to-r from-black/80 via-black/40 to-transparent" />
 
         <div className="relative max-w-7xl mx-auto px-6 w-full">
           <div className="max-w-2xl backdrop-blur-sm bg-white/10 p-8 rounded-3xl border border-white/20">
             <span className="text-blue-400 font-bold tracking-widest uppercase text-sm mb-4 block">
               Your Future Awaits
             </span>
-            <h1 className="text-6xl font-extrabold text-white leading-tight mb-6">
+            <h1 className="text-3xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               Master Your <span className="primary-text ">Global</span> Journey
             </h1>
-            <p className="text-xl text-gray-200 mb-8 leading-relaxed">
+            <p className="text-md md:text-xl text-gray-200 mb-8 leading-relaxed">
               We provide expert guidance to help you navigate the complexities
               of international education and secure your spot in world-class
               universities.
             </p>
-            <div className="flex gap-4">
+            <div className="flex gap-4 flex-col md:flex-row">
               <button
                 onClick={() => setOpen(true)}
                 className="primary-bg hover:btn-gold text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105"
@@ -319,7 +319,7 @@ export default function Home() {
               </button>
               <Link
                 href="/courseLists"
-                className="border border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition-all"
+                className="border border-white text-center text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition-all"
               >
                 Explore Courses
               </Link>
@@ -855,7 +855,11 @@ export default function Home() {
                 }`}
               >
                 {/* Icon */}
-                <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-3 overflow-hidden bg-gray-100">
+                <div
+                  className={`w-12 h-12 rounded-lg flex items-center justify-center mb-3 overflow-hidden ${
+                    magnet.image ? "bg-gray-100" : magnet.color
+                  }`}
+                >
                   {magnet.image ? (
                     <img
                       src={magnet.image}
